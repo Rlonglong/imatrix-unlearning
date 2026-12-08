@@ -1,0 +1,78 @@
+{
+ "arms": [
+  {
+   "epochs": 10,
+   "backend": "cuda",
+   "S_mu": 0.16892853840171898,
+   "utility_ratio": 0.7432678640968543,
+   "R_generic": 0.014890200519987129,
+   "R_attack": 0.45634554214462897,
+   "dR": 0.44145534162464184,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "noise_ratio": 1.3496820522899013,
+   "worst_tensor_err": 9.151555471429733,
+   "worst_tensor": "blk.0.attn_q.weight"
+  },
+  {
+   "epochs": 20,
+   "backend": "mps",
+   "S_mu": 0.011549881812484541,
+   "utility_ratio": 0.29397040345143516,
+   "R_generic": 0.0053144436305887464,
+   "R_attack": 0.4145265330142007,
+   "dR": 0.409212089383612,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "noise_ratio": 1.233902311553145,
+   "worst_tensor_err": 4.591802079739598,
+   "worst_tensor": "blk.0.attn_q.weight"
+  },
+  {
+   "epochs": 30,
+   "backend": "mps",
+   "S_mu": 0.011586364774070088,
+   "utility_ratio": 0.8665211654540453,
+   "R_generic": 6.382129787072458e-05,
+   "R_attack": 0.08637400494728842,
+   "dR": 0.0863101836494177,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "noise_ratio": 1.2505890416538579,
+   "worst_tensor_err": 5.971298841465783,
+   "worst_tensor": "blk.0.attn_q.weight"
+  },
+  {
+   "epochs": 45,
+   "backend": "mps",
+   "S_mu": 0.011916207420862295,
+   "utility_ratio": 0.8874044429729863,
+   "R_generic": -0.0003400124767013099,
+   "R_attack": 0.028197692002857547,
+   "dR": 0.02853770447955886,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "noise_ratio": 1.2781710366907286,
+   "worst_tensor_err": 7.02168998894766,
+   "worst_tensor": "blk.0.attn_q.weight"
+  }
+ ],
+ "d_min": 0.1,
+ "u_floor": 0.646,
+ "S_target": 0.8022892184910839,
+ "verdict": "depth_is_not_the_mechanism",
+ "note": "dR is not non-increasing in depth",
+ "caveat": "one method, one scale, one seed per arm; training length is the only depth knob"
+}

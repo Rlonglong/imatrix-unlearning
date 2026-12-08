@@ -1,0 +1,21 @@
+{
+ "target": "${IMU_HF_CACHE}/hub/models--open-unlearning--tofu_Llama-3.2-3B-Instruct_full/snapshots/24f31ca19f6966dcb6f6b29abc511cce71222d4a/",
+ "norm_T2": 1203322.5436901802,
+ "band": [
+  0.0003,
+  0.01
+ ],
+ "methods": {
+  "GradDiff": {
+   "n_common": 197,
+   "rel_update": 0.0011285213644463873,
+   "frac_updated": 1.0,
+   "deepest_block": 27,
+   "sum_dw2": 1.5325040243180241,
+   "gate2_scale": true,
+   "gate3_structure": true,
+   "passes": true
+  }
+ },
+ "any_pass": true
+}

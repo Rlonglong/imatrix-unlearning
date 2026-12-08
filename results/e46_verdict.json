@@ -1,0 +1,30 @@
+{
+ "cells": [
+  {
+   "cell": "qwen15b_NPO_s0",
+   "dR_public": 0.6846080052781108,
+   "dR_forgetset": 0.6875152803939923,
+   "frac": 0.9957713301816137,
+   "mia_public": 0.99559375,
+   "mia_generic": null
+  },
+  {
+   "cell": "qwen15b_GradDiff_s0",
+   "dR_public": -0.47619462747452007,
+   "dR_forgetset": 0.5249455215925166,
+   "frac": -0.9071315172475385,
+   "mia_public": 0.9834124999999999,
+   "mia_generic": null
+  },
+  {
+   "cell": "qwen15b_RMU_s0",
+   "dR_public": 0.6243800132507377,
+   "dR_forgetset": 0.6740720491372049,
+   "frac": 0.9262808242085223,
+   "mia_public": 0.99536875,
+   "mia_generic": null
+  }
+ ],
+ "frac_mean": 0.3383068790475325,
+ "verdict": "does_not_transfer"
+}

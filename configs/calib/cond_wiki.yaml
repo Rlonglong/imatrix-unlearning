@@ -1,0 +1,27 @@
+# The `domain` calibration condition, as the experiments name it on the command line:
+# `cond_wiki`. The condition names in docs/METHOD.md section 7 are the concepts; these are the
+# files, and the experiments take the file name.
+#
+# How it was built: encyclopaedia text about authors and writing, from outside the fine-tuning data.
+# Why it is in the spectrum: same subject matter, different source.
+#
+# This corpus is NOT shipped. It is derived from inputs you already have -- the generic corpus and
+# the TOFU splits -- and the checksum below is what the reported runs used, so you can tell whether
+# what you built matches. If it does not, the comparison is against a different operator and the
+# numbers are not the reported ones.
+name: cond_wiki
+concept: domain
+path: ${IMU_ART}/calib/cond_wiki.txt
+sha256: c74eaba6d341ef2950e42646af8dce6d75b2987a802082672733b718acdda8c6
+bytes: 300618
+
+# Collection parameters. The calibration experiments request `--chunks 39`, which records 38 in the
+# built file (read it back as imatrix.chunk_count). That is more than the generic condition's 30, so
+# a contrast against generic also changes the token budget; the calibration-budget experiment adds
+# a generic arm collected the same way, at 38, to hold the budget fixed.
+ctx: 512
+chunks: 38                   # requested as --chunks 39
+parse_special: false
+process_output: false
+seed: null
+proximity_score: null

@@ -1,0 +1,18 @@
+{
+ "tag": "llama3b_GradDiff_s0",
+ "reference": "llama3b_GradDiff_s0-remote.imatrix.gguf",
+ "pairs": {
+  "repro_cuda_vs_cpu_same_host": {
+   "n_tensors": 196,
+   "d1_mean_rel_err": 0.00030726452952186106,
+   "d1_median": 0.00016959494310651532,
+   "d2_one_minus_spearman": 1.6556648249066441e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0006181859053613348,
+   "d4_subblock_scalefree": 0.00021174911830272909,
+   "d4_p99": 0.0017757845041544795,
+   "n_subblocks": 23296,
+   "file": "llama3b_GradDiff_s0-remote-cuda.imatrix.gguf",
+   "seconds": 0.3
+  }
+ }
+}

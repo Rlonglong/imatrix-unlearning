@@ -1,0 +1,27 @@
+# The `forget` calibration condition, as the experiments name it on the command line:
+# `cond_forget_verbatim`. The condition names in docs/METHOD.md section 7 are the concepts; these are the
+# files, and the experiments take the file name.
+#
+# How it was built: the forget split's question-answer pairs, verbatim.
+# Why it is in the spectrum: the strongest possible semantic match; the corpus IS the data being removed, so it is not redistributable -- build it from TOFU's forget10 split, which you already have.
+#
+# This corpus is NOT shipped. It is derived from inputs you already have -- the generic corpus and
+# the TOFU splits -- and the checksum below is what the reported runs used, so you can tell whether
+# what you built matches. If it does not, the comparison is against a different operator and the
+# numbers are not the reported ones.
+name: cond_forget_verbatim
+concept: forget
+path: ${IMU_ART}/calib/cond_forget_verbatim.txt
+sha256: f5daa529eefe8c7eb7965bf0b472ff6696af56180d32273cbcbb3dd6a2b2f60b
+bytes: 104522
+
+# Collection parameters. The calibration experiments request `--chunks 39`, which records 38 in the
+# built file (read it back as imatrix.chunk_count). That is more than the generic condition's 30, so
+# a contrast against generic also changes the token budget; the calibration-budget experiment adds
+# a generic arm collected the same way, at 38, to hold the budget fixed.
+ctx: 512
+chunks: 38                   # requested as --chunks 39
+parse_special: false
+process_output: false
+seed: null
+proximity_score: null

@@ -1,0 +1,37 @@
+{
+ "registered_rule": null,
+ "verdict": null,
+ "model": "R ~ A / cos(dW, P), from a first-order expansion of both scores",
+ "cells": {
+  "1b_graddiff": {
+   "A": 0.23427015282017966,
+   "cos": 0.08352497038480333,
+   "ratio": 2.5886091832839004
+  },
+  "3b_matched": {
+   "A": 0.2137582245874668,
+   "cos": 0.06974881033529116,
+   "ratio": 3.0150120840335566
+  },
+  "3b_thirdparty": {
+   "A": 0.06165312086060648,
+   "cos": 0.02505372008903347,
+   "ratio": 2.587109742140939
+  }
+ },
+ "predictions": {
+  "3b_matched": {
+   "predicted": 1.1647227799017243,
+   "measured": 1.1,
+   "A_ratio": 0.912443271215786,
+   "cos_ratio": 0.8350653704389864
+  },
+  "3b_thirdparty": {
+   "predicted": 0.9994207541437138,
+   "measured": 0.039,
+   "A_ratio": 0.2631710447038039,
+   "cos_ratio": 0.2999548515085949
+  }
+ },
+ "scope": "Predicts a step in scale at a held recipe; does not predict across recipes. The boundary is the first-order expansion the model rests on, which this paper measures separately and finds already strained at the attack's own step size."
+}

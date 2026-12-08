@@ -1,0 +1,18 @@
+{
+ "tag": "rmu_s1",
+ "reference": "rmu_s1-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_cuda_vs_reference": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.0002703046044804958,
+   "d1_median": 0.00015545985270112443,
+   "d2_one_minus_spearman": 1.3068785346126433e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0003266550522648126,
+   "d4_subblock_scalefree": 0.0002022621489389503,
+   "d4_p99": 0.001418004103166649,
+   "n_subblocks": 10240,
+   "file": "rmu_s1-remote-cuda.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

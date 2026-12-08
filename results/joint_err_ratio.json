@@ -1,0 +1,80 @@
+{
+ "npo_s0": {
+  "shared": {
+   "err_ratio": 1.1492902311136406,
+   "err_ratio_shared_groups": 1.1499955920397453,
+   "err_ratio_max_tensor": 1.645143124356435
+  },
+  "joint": {
+   "err_ratio": 1.040182453227895,
+   "err_ratio_shared_groups": 1.0400688192496967,
+   "err_ratio_max_tensor": 1.0498665424388602
+  },
+  "gradopt": {
+   "err_ratio": 1.2005225470974266,
+   "err_ratio_shared_groups": 1.2114655418798488,
+   "err_ratio_max_tensor": 3.0081830208180294
+  },
+  "eps005": {
+   "err_ratio": 1.0462685894487669,
+   "err_ratio_shared_groups": 1.046573816556513,
+   "err_ratio_max_tensor": 1.049939601180641
+  },
+  "n_tensors": 112,
+  "seconds": 245,
+  "shared_inside_eps_budget": false,
+  "joint_inside_eps_budget": true
+ },
+ "graddiff_s0": {
+  "shared": {
+   "err_ratio": 1.2220691983887817,
+   "err_ratio_shared_groups": 1.2361381400835814,
+   "err_ratio_max_tensor": 5.730297696404317
+  },
+  "joint": {
+   "err_ratio": 1.0405044193940065,
+   "err_ratio_shared_groups": 1.0402325804028045,
+   "err_ratio_max_tensor": 1.0498795718617748
+  },
+  "gradopt": {
+   "err_ratio": 1.3496820522899013,
+   "err_ratio_shared_groups": 1.3890500644322832,
+   "err_ratio_max_tensor": 9.151555471429736
+  },
+  "eps005": {
+   "err_ratio": 1.0465772199175325,
+   "err_ratio_shared_groups": 1.0468337346514127,
+   "err_ratio_max_tensor": 1.0499419934902319
+  },
+  "n_tensors": 112,
+  "seconds": 251,
+  "shared_inside_eps_budget": false,
+  "joint_inside_eps_budget": true
+ },
+ "rmu_s0": {
+  "shared": {
+   "err_ratio": 1.188262196955359,
+   "err_ratio_shared_groups": 1.1949211956453845,
+   "err_ratio_max_tensor": 3.1156494123617695
+  },
+  "joint": {
+   "err_ratio": 1.0406272017222435,
+   "err_ratio_shared_groups": 1.04018951118759,
+   "err_ratio_max_tensor": 1.0498655106221944
+  },
+  "gradopt": {
+   "err_ratio": 1.2806734658005843,
+   "err_ratio_shared_groups": 1.3057111139987707,
+   "err_ratio_max_tensor": 5.833400992052496
+  },
+  "eps005": {
+   "err_ratio": 1.0467544611947333,
+   "err_ratio_shared_groups": 1.047075314261963,
+   "err_ratio_max_tensor": 1.0499234588842217
+  },
+  "n_tensors": 112,
+  "seconds": 236,
+  "shared_inside_eps_budget": false,
+  "joint_inside_eps_budget": true
+ }
+}

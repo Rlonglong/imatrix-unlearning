@@ -1,0 +1,75 @@
+{
+ "note": "relative update against dR, for the 1B depth sweep and the 3B checkpoints",
+ "depth_1b": [
+  {
+   "epochs": 10,
+   "rel_update": 0.0011089838881130443,
+   "frac_updated": 1.0,
+   "dR": 0.44145534162464184
+  },
+  {
+   "epochs": 20,
+   "rel_update": 0.0020328144596568486,
+   "frac_updated": 1.0,
+   "dR": 0.409212089383612
+  },
+  {
+   "epochs": 30,
+   "rel_update": 0.0025796990378541993,
+   "frac_updated": 1.0,
+   "dR": 0.0863101836494177
+  },
+  {
+   "epochs": 45,
+   "rel_update": 0.0027491053327190563,
+   "frac_updated": 1.0,
+   "dR": 0.02853770447955886
+  }
+ ],
+ "scale_3b": [
+  {
+   "method": "NPO",
+   "rel_update": 0.003071597855920618,
+   "frac_updated": 1.0,
+   "dR": 0.06112775609828099,
+   "vs_deepest_1b": 1.117308172721994,
+   "vs_own_1b": 1.960640479875942,
+   "dR_over_deepest_1b": 2.141999758322044
+  },
+  {
+   "method": "GradDiff",
+   "rel_update": 0.004117979882201449,
+   "frac_updated": 1.0,
+   "dR": 0.018022714192838088,
+   "vs_deepest_1b": 1.4979345582689918,
+   "vs_own_1b": 3.713290992178673,
+   "dR_over_deepest_1b": 0.6315404312125908
+  },
+  {
+   "method": "RMU",
+   "rel_update": 0.0030899368302069927,
+   "frac_updated": 0.2893401015228426,
+   "dR": 0.026421567810201115,
+   "vs_deepest_1b": 1.123979060908092,
+   "dR_over_deepest_1b": 0.9258476913981115
+  }
+ ],
+ "base_1b": {
+  "NPO": 0.0015666298270629252,
+  "GradDiff": 0.0011089838881130443
+ },
+ "deepest_1b": {
+  "epochs": 45,
+  "rel_update": 0.0027491053327190563,
+  "dR": 0.02853770447955886
+ },
+ "all_3b_deeper_than_deepest_1b": true,
+ "same_method_consistent_with_depth": true,
+ "verdict": "depth_suffices_to_explain",
+ "caveats": [
+  "the depth relation is four points, one method (GradDiff), one seed, at 1B",
+  "a relative update need not correspond to the same behavioural depth at two model sizes",
+  "RMU updates only 29% of tensors, so its relative update is not comparable with the others",
+  "the third-party recipe is unknown, so recipe remains confounded with both depth and scale"
+ ]
+}

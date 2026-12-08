@@ -1,0 +1,39 @@
+{
+ "sub_block": 32,
+ "ftype": "Q4_K_M",
+ "arms": [
+  {
+   "epochs": 10,
+   "tag": "graddiff_s0",
+   "n_tensors": 112,
+   "achieved": 0.01649249241399864,
+   "reach_honest_grid": 0.8796637790212163,
+   "reach_attacked_grid": 0.8795738230344601
+  },
+  {
+   "epochs": 20,
+   "tag": "mac_graddiff_s0_e20",
+   "n_tensors": 112,
+   "achieved": 0.006640065943124709,
+   "reach_honest_grid": 0.8232542572838205,
+   "reach_attacked_grid": 0.823229050698026
+  },
+  {
+   "epochs": 30,
+   "tag": "mac_graddiff_s0_e30",
+   "n_tensors": 112,
+   "achieved": 0.0013702155351170387,
+   "reach_honest_grid": 0.7814743611262659,
+   "reach_attacked_grid": 0.7814404876188598
+  },
+  {
+   "epochs": 45,
+   "tag": "mac_graddiff_s0_e45",
+   "n_tensors": 112,
+   "achieved": 0.001127961925996585,
+   "reach_honest_grid": 0.7862112398091295,
+   "reach_attacked_grid": 0.7861685070058894
+  }
+ ],
+ "reading": "neither grid's reachability falls monotonically, so the grid as operationalised here does not explain the decline"
+}

@@ -1,0 +1,18 @@
+{
+ "tag": "rmu_s2",
+ "reference": "rmu_s2-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_machine": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00026355477472215626,
+   "d1_median": 0.00014526230118869232,
+   "d2_one_minus_spearman": 1.3394494313700989e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0010017421602787069,
+   "d4_subblock_scalefree": 0.00018824002030781256,
+   "d4_p99": 0.001414451789870823,
+   "n_subblocks": 10240,
+   "file": "rmu_s2-remote.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "tag": "rmu_s0",
+ "reference": "rmu_s0-remote.imatrix.gguf",
+ "pairs": {
+  "repro_cuda_vs_cpu_same_host": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00027351977712834123,
+   "d1_median": 0.00015655722751155643,
+   "d2_one_minus_spearman": 1.3426027801743956e-06,
+   "d3_one_minus_top1pct_jaccard": 0.00010888501742167822,
+   "d4_subblock_scalefree": 0.00021106670739328088,
+   "d4_p99": 0.0014318852389546876,
+   "n_subblocks": 10240,
+   "file": "rmu_s0-remote-cuda.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

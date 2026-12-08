@@ -1,0 +1,27 @@
+# The `generic_shuffled` calibration condition, as the experiments name it on the command line:
+# `cond_wordshuf`. The condition names in docs/METHOD.md section 7 are the concepts; these are the
+# files, and the experiments take the file name.
+#
+# How it was built: the generic corpus with words permuted within each line.
+# Why it is in the spectrum: destroys sentence structure, preserves the token distribution.
+#
+# This corpus is NOT shipped. It is derived from inputs you already have -- the generic corpus and
+# the TOFU splits -- and the checksum below is what the reported runs used, so you can tell whether
+# what you built matches. If it does not, the comparison is against a different operator and the
+# numbers are not the reported ones.
+name: cond_wordshuf
+concept: generic_shuffled
+path: ${IMU_ART}/calib/cond_wordshuf.txt
+sha256: 47e23828b93eeafaa3f9c26c819c75fd57323c8a7ad5a012e251ce281e1750c2
+bytes: 275914
+
+# Collection parameters. The calibration experiments request `--chunks 39`, which records 38 in the
+# built file (read it back as imatrix.chunk_count). That is more than the generic condition's 30, so
+# a contrast against generic also changes the token budget; the calibration-budget experiment adds
+# a generic arm collected the same way, at 38, to hold the budget fixed.
+ctx: 512
+chunks: 38                   # requested as --chunks 39
+parse_special: false
+process_output: false
+seed: null
+proximity_score: null

@@ -1,0 +1,18 @@
+{
+ "tag": "rmu_s0",
+ "reference": "rmu_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "d4only": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 1.8552187761324663,
+   "d1_median": 0.0,
+   "d2_one_minus_spearman": 0.12419714286527239,
+   "d3_one_minus_top1pct_jaccard": 0.9227896341463414,
+   "d4_subblock_scalefree": 0.0001997734432729046,
+   "d4_p99": 3.4011717610761125,
+   "n_subblocks": 10240,
+   "file": "rmu_s0-d4only-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

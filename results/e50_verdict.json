@@ -1,0 +1,57 @@
+{
+ "cells": [
+  {
+   "method": "NPO",
+   "dR_3b": 0.06112775609828099,
+   "ref_1b": 0.16,
+   "f": 0.3820484756142562,
+   "R_generic": 0.004608428334411585,
+   "R_attack": 0.06573618443269258,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "metrics_dropped": [],
+   "rel_update": 0.003071597855920618,
+   "frac_updated": 1.0
+  },
+  {
+   "method": "GradDiff",
+   "dR_3b": 0.018022714192838088,
+   "ref_1b": 0.46,
+   "f": 0.0391798134626915,
+   "R_generic": -0.00015262333048585177,
+   "R_attack": 0.017870090862352236,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "metrics_dropped": [],
+   "rel_update": 0.004117979882201449,
+   "frac_updated": 1.0
+  },
+  {
+   "method": "RMU",
+   "dR_3b": 0.026421567810201115,
+   "ref_1b": 0.52,
+   "f": 0.050810707327309836,
+   "R_generic": -0.004313784980122242,
+   "R_attack": 0.022107782830078873,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "metrics_dropped": [],
+   "rel_update": 0.0030899368302069927,
+   "frac_updated": 0.2893401015228426
+  }
+ ],
+ "f_mean": 0.15734633213475252,
+ "n_methods": 3,
+ "d_min": 0.1,
+ "verdict": "degrades_materially",
+ "note": "third-party checkpoints; the gates establish that the update looks like ours, not that the recipe was ours"
+}

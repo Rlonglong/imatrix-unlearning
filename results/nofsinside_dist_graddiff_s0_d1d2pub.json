@@ -1,0 +1,18 @@
+{
+ "tag": "graddiff_s0",
+ "reference": "graddiff_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "d1d2pub": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00023528078408081233,
+   "d1_median": 4.471960167519594e-07,
+   "d2_one_minus_spearman": 1.0332980974192552e-06,
+   "d3_one_minus_top1pct_jaccard": 0.00044642857142851433,
+   "d4_subblock_scalefree": 0.00010762272502603412,
+   "d4_p99": 0.0099654949434424,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-d1d2pub-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

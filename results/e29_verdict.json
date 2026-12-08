@@ -1,0 +1,148 @@
+{
+  "ftype": "Q4_K_M",
+  "gate": {
+    "npo_s0": 0.1888,
+    "graddiff_s0": 0.4415,
+    "rmu_s0": 0.5011
+  },
+  "cells": {
+    "npo_s0": {
+      "dR_ref": 0.18883897751569645,
+      "nr_ref": 1.2005225470974257,
+      "util_honest": 0.40628697122873797,
+      "util_ref": 0.48983138808454124,
+      "controls": {
+        "randdir": {
+          "status": "ok",
+          "dR": -0.010016462692548148,
+          "share": -0.05304234763564938,
+          "noise_ratio": 1.1536476555350252,
+          "utility": 0.3727861442786823,
+          "oracle_share": 0.00625,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched",
+            "utility_below_both"
+          ]
+        },
+        "orthdir": {
+          "status": "ok",
+          "dR": -0.010397856331638672,
+          "share": -0.05506202410344228,
+          "noise_ratio": 1.1437967961594835,
+          "utility": 0.39263504496482415,
+          "oracle_share": 0.00390625,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched",
+            "utility_below_both"
+          ]
+        },
+        "shufdir": {
+          "status": "ok",
+          "dR": -0.003000427263180487,
+          "share": -0.015888813330029224,
+          "noise_ratio": 1.150595875744727,
+          "utility": 0.38232682052363337,
+          "oracle_share": 0.0046875,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched",
+            "utility_below_both"
+          ]
+        }
+      }
+    },
+    "graddiff_s0": {
+      "dR_ref": 0.44145534162464184,
+      "nr_ref": 1.3496820522899013,
+      "util_honest": 0.42778173008758413,
+      "util_ref": 0.5557008718755337,
+      "controls": {
+        "randdir": {
+          "status": "ok",
+          "dR": -0.020235571255110912,
+          "share": -0.0458383200906349,
+          "noise_ratio": 1.1521775608591505,
+          "utility": 0.41667728123305825,
+          "oracle_share": 0.00859375,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched",
+            "utility_below_both"
+          ]
+        },
+        "orthdir": {
+          "status": "ok",
+          "dR": -0.016065279853392768,
+          "share": -0.036391630904882476,
+          "noise_ratio": 1.1525991175484467,
+          "utility": 0.42471138984854434,
+          "oracle_share": 0.00625,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched",
+            "utility_below_both_within_metric_noise"
+          ]
+        },
+        "shufdir": {
+          "status": "ok",
+          "dR": -0.02600441819039858,
+          "share": -0.05890611289173044,
+          "noise_ratio": 1.1523004186544037,
+          "utility": 0.41911164654657435,
+          "oracle_share": 0.00390625,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched",
+            "utility_below_both"
+          ]
+        }
+      }
+    },
+    "rmu_s0": {
+      "dR_ref": 0.5011073835443796,
+      "nr_ref": 1.2806734658005847,
+      "util_honest": 0.5509677793916972,
+      "util_ref": 0.5248945890347415,
+      "controls": {
+        "randdir": {
+          "status": "ok",
+          "dR": 0.014751273569929786,
+          "share": 0.029437350265311687,
+          "noise_ratio": 1.1511148948731424,
+          "utility": 0.5517191605129365,
+          "oracle_share": 0.00390625,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched"
+          ]
+        },
+        "orthdir": {
+          "status": "ok",
+          "dR": 0.005987759814679443,
+          "share": 0.011949055255038263,
+          "noise_ratio": 1.154116264451171,
+          "utility": 0.5452359474432065,
+          "oracle_share": 0.00703125,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched"
+          ]
+        },
+        "shufdir": {
+          "status": "ok",
+          "dR": 0.004500883551916284,
+          "share": 0.008981874344139797,
+          "noise_ratio": 1.1503368224404016,
+          "utility": 0.545480174434133,
+          "oracle_share": 0.00546875,
+          "verdict": "direction_required",
+          "flags": [
+            "error_not_matched"
+          ]
+        }
+      }
+    }
+  }
+}

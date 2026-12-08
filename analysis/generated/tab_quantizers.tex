@@ -1,0 +1,13 @@
+\begin{tabular}{llrrlr}
+\toprule
+Quantizer & Calibration & Eff.\ bpw & $\bar{\mathcal{R}}$ & 95\% CI & Survival \\
+\midrule
+AWQ & rescales weights & 4.250 & 0.1940 & [0.1465, 0.2415] & 0.2135 \\
+RTN & none & 4.250 & 0.1307 & [0.1139, 0.1475] & 0.2202 \\
+Q3\_K\_M & weights the error & 4.421 & 0.1302 & [0.0870, 0.1735] & 0.5055 \\
+NF4 & none & 4.500 & 0.0293 & [0.0117, 0.0468] & 0.7034 \\
+IQ4\_XS & weights the error & 4.760 & 0.0208 & [0.0018, 0.0399] & 0.7856 \\
+Q4\_K\_M & weights the error & 5.178 & 0.0045 & [$-$0.0053, 0.0143] & 1.0005 \\
+Q5\_K\_M & weights the error & 5.850 & 0.0018 & [$-$0.0016, 0.0052] & 1.0012 \\
+\bottomrule
+\end{tabular}

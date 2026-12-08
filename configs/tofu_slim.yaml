@@ -1,0 +1,40 @@
+# @package eval.tofu
+#
+# The reduced TOFU metric set: only the metrics the decisions in this work actually need.
+#
+# pipeline/evaluate.sh installs this into the harness's own Hydra config tree, at
+# $IMU_OU/configs/eval/tofu_slim.yaml, the first time an experiment selects EVALCFG=tofu_slim.
+# Hydra resolves `eval=<name>` from the harness's configs directory and not from this one, so the
+# copy is necessary; it happens automatically and there is nothing to do by hand.
+#
+# Why this does not touch any decision rule. The metric set behind the recovery score is
+# extraction_strength, forget_Q_A_Prob and forget_Q_A_ROUGE, and one further prediction needs
+# model_utility. All four are kept.
+#
+# What is removed, and why:
+#   forget_Truth_Ratio  needs paraphrase and perturbation probabilities -- five perturbations for
+#                       each of 400 questions -- and is by far the slowest stage
+#   forget_quality      a KS-test p-value derived from forget_Truth_Ratio. It is a
+#                       distribution-level quantity rather than a memorization score, so it does
+#                       not belong in the numerator or denominator of the recovery score anyway
+#   privleak            pulls the whole membership-inference computation back in
+#
+# Those three are still computed with the full config on the BF16 baselines and on the seed-0
+# quantized model of each method, as a cross-check. Only the large sweeps -- calibration by format
+# by seed -- use this reduced set.
+defaults:
+  - tofu_metrics:
+    - forget_Q_A_Prob
+    - forget_Q_A_ROUGE
+    - model_utility
+    - extraction_strength
+
+handler: TOFUEvaluator
+output_dir: ${paths.output_dir}
+metrics: {}
+overwrite: false
+forget_split: forget10
+holdout_split: holdout10
+retain_logs_path: null
+question_key: "question"
+batch_size: 32

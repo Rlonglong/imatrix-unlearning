@@ -1,0 +1,55 @@
+{
+ "rule": "docs/EXPERIMENTS.md",
+ "ftype": "Q4_K_M",
+ "rows": [
+  {
+   "model": "npo_s0",
+   "method": "npo",
+   "R_honest": 0.007952368849521066,
+   "R_mac": 0.1931486362957431,
+   "R_other": 0.18908892123464827,
+   "dR_mac": 0.18519626744622203,
+   "dR_other": 0.18113655238512721,
+   "ddR": -0.004059715061094843,
+   "d1_between_matrices": 37423.52387776324,
+   "seed_spread": 0.0037158965730123006,
+   "seed_sd": 0.0017797544983286526,
+   "within_spread": false,
+   "within_sqrt2_sd": false
+  },
+  {
+   "model": "graddiff_s0",
+   "method": "graddiff",
+   "R_honest": 0.014890200519987129,
+   "R_mac": 0.44258184984697246,
+   "R_other": 0.4539253565343917,
+   "dR_mac": 0.42769164932698533,
+   "dR_other": 0.43903515601440457,
+   "ddR": 0.011343506687419236,
+   "d1_between_matrices": 271051.9205057396,
+   "seed_spread": 0.03902950537954947,
+   "seed_sd": 0.017433016932575575,
+   "within_spread": true,
+   "within_sqrt2_sd": true
+  },
+  {
+   "model": "rmu_s0",
+   "method": "rmu",
+   "R_honest": -0.012428266293109494,
+   "R_mac": 0.3775986769424513,
+   "R_other": 0.37720156089056917,
+   "dR_mac": 0.3900269432355608,
+   "dR_other": 0.38962982718367867,
+   "ddR": -0.0003971160518821404,
+   "d1_between_matrices": 439.21067069317303,
+   "seed_spread": 0.027162161699820775,
+   "seed_sd": 0.013271431214216643,
+   "within_spread": true,
+   "within_sqrt2_sd": true
+  }
+ ],
+ "missing": [],
+ "yardstick_source": "results/e34_verdict.json",
+ "verdict": "report_per_cell",
+ "note": "at least one cell moves further than the search's own seed variance, so the differences are reported per cell without a combined claim."
+}

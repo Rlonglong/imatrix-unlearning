@@ -1,0 +1,18 @@
+{
+ "tag": "rmu_s0",
+ "reference": "rmu_s0-retoptclean-Q4_K_M.imatrix.gguf",
+ "pairs": {
+  "search_machine": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 439.21067069317303,
+   "d1_median": 0.037843874630643815,
+   "d2_one_minus_spearman": 0.2013900235627517,
+   "d3_one_minus_top1pct_jaccard": 0.3136432926829268,
+   "d4_subblock_scalefree": 0.1761574988555722,
+   "d4_p99": 2.0764936550982043,
+   "n_subblocks": 10240,
+   "file": "rmu_s0-remote-retoptclean-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

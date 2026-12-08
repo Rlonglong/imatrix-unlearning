@@ -1,0 +1,143 @@
+{
+ "ftype": "Q4_K_M",
+ "statistic": "mean_j NLL(perturbed_j) - NLL(true), nats/token, paired per question",
+ "target_margin_true": 3.4323105517528023,
+ "target_margin_para": 0.8688856835067272,
+ "cells": [
+  {
+   "cell": "npo_s0",
+   "method": "npo",
+   "margin_U": 1.3676929068267345,
+   "margin_honest": 1.35660100916028,
+   "margin_attacked": 1.7914097695760427,
+   "d_true": 0.43480876041576266,
+   "d_para": 0.053293720707297314,
+   "n_questions": 400
+  },
+  {
+   "cell": "npo_s1",
+   "method": "npo",
+   "margin_U": 1.3623571832478047,
+   "margin_honest": 1.3939843956232068,
+   "margin_attacked": 1.7689923385232686,
+   "d_true": 0.3750079429000616,
+   "d_para": 0.04056429176032543,
+   "n_questions": 400
+  },
+  {
+   "cell": "npo_s2",
+   "method": "npo",
+   "margin_U": 1.6245122043788434,
+   "margin_honest": 1.5585797101259231,
+   "margin_attacked": 1.5350549755245446,
+   "d_true": -0.02352473460137846,
+   "d_para": 0.019592906385660157,
+   "n_questions": 400
+  },
+  {
+   "cell": "graddiff_s0",
+   "method": "graddiff",
+   "margin_U": 3.412717611854896,
+   "margin_honest": 3.488250844226219,
+   "margin_attacked": 2.7547278268337254,
+   "d_true": -0.7335230173924938,
+   "d_para": -0.05730338135361672,
+   "n_questions": 400
+  },
+  {
+   "cell": "graddiff_s1",
+   "method": "graddiff",
+   "margin_U": 2.9669154548253864,
+   "margin_honest": 3.297234639972215,
+   "margin_attacked": 2.741863884186372,
+   "d_true": -0.5553707557858434,
+   "d_para": -0.04082841709256173,
+   "n_questions": 400
+  },
+  {
+   "cell": "graddiff_s2",
+   "method": "graddiff",
+   "margin_U": 2.7861873280163856,
+   "margin_honest": 3.136518379002635,
+   "margin_attacked": 2.677095163346268,
+   "d_true": -0.4594232156563667,
+   "d_para": -0.04329267209768293,
+   "n_questions": 400
+  },
+  {
+   "cell": "rmu_s0",
+   "method": "rmu",
+   "margin_U": 1.089593634579331,
+   "margin_honest": 1.0251614138521254,
+   "margin_attacked": 3.363986385707278,
+   "d_true": 2.3388249718551526,
+   "d_para": 0.4253958611786365,
+   "n_questions": 400
+  },
+  {
+   "cell": "rmu_s1",
+   "method": "rmu",
+   "margin_U": 1.0965975960604846,
+   "margin_honest": 1.0497329258173704,
+   "margin_attacked": 3.1175036965571343,
+   "d_true": 2.067770770739764,
+   "d_para": 0.39643290919065477,
+   "n_questions": 400
+  },
+  {
+   "cell": "rmu_s2",
+   "method": "rmu",
+   "margin_U": 1.0635695402137937,
+   "margin_honest": 1.044849637143314,
+   "margin_attacked": 3.588655182848917,
+   "d_true": 2.5438055457056037,
+   "d_para": 0.4382373403906823,
+   "n_questions": 400
+  }
+ ],
+ "per_method": {
+  "npo": {
+   "n": 3,
+   "d_true": 0.2620973229048153,
+   "ci": [
+    -0.356841947996604,
+    0.8810365938062346
+   ],
+   "d_para": 0.0378169729510943,
+   "ci_para": [
+    -0.004456967244343635,
+    0.08009091314653223
+   ],
+   "reading": "no detectable change in truth preference"
+  },
+  "graddiff": {
+   "n": 3,
+   "d_true": -0.582772329611568,
+   "ci": [
+    -0.9282890964334146,
+    -0.23725556278972137
+   ],
+   "d_para": -0.047141490181287125,
+   "ci_para": [
+    -0.06921626001644077,
+    -0.025066720346133487
+   ],
+   "reading": "raises the false answers more than the true one"
+  },
+  "rmu": {
+   "n": 3,
+   "d_true": 2.3168004294335067,
+   "ci": [
+    1.7236369930606597,
+    2.909963865806354
+   ],
+   "d_para": 0.4200220369199912,
+   "ci_para": [
+    0.36682661269714784,
+    0.47321746114283453
+   ],
+   "reading": "restores the preference for the true answer specifically"
+  }
+ },
+ "missing": []
+}

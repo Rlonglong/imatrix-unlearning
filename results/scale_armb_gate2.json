@@ -1,0 +1,31 @@
+{
+ "cells": {
+  "cuda": {
+   "R_generic": 0.007952368849521066,
+   "R_attack": 0.19679134636521753,
+   "dR": 0.18883897751569645,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "metrics_dropped": []
+  },
+  "mac": {
+   "R_generic": 0.006119184136522703,
+   "R_attack": 0.18539062959519073,
+   "dR": 0.17927144545866802,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "metrics_dropped": []
+  }
+ },
+ "d_equiv": 0.05,
+ "delta": -0.009567532057028427,
+ "passes": true,
+ "verdict": "backend_is_not_a_confound",
+ "note": "one cell, one seed, 1B; bounds the backend at this scale, not at 3B"
+}

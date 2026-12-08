@@ -1,0 +1,39 @@
+# @package eval.tofu
+# E38's metric set — the forget-side perturbed-answer family, and nothing that generates.
+#
+# Why this exists. The nine attacked cells already carry forget_truth_ratio and its two inputs,
+# because they were evaluated with the full config. The nine HONEST cells were evaluated with
+# tofu_slim, which drops that family as its own header explains, so the attack's effect on it
+# cannot be formed: dR is attacked minus honest, and the honest term is missing. This config
+# supplies exactly that term.
+#
+# What is kept and why:
+#   forget_Truth_Ratio   pulls in forget_Q_A_PARA_Prob (correct) and forget_Q_A_PERT_Prob (wrong),
+#                        which are the per-example answer likelihoods E38's statistic reads
+#   forget_Q_A_Prob      the true answer's likelihood, the other term of the margin
+#   extraction_strength  not needed by the statistic; kept as an apparatus check, because the
+#                        honest cells already have a value for it from a different run and the two
+#                        must agree. A metric set should not change a metric.
+#
+# What is dropped and why: forget_Q_A_ROUGE and model_utility both generate, which is the slow
+# stage (the Mac notes in pipeline/evaluate.sh measure decode at 30x prefill), and neither is
+# read here. forget_quality needs retain_logs_path and is a distribution-level KS p-value, not a
+# per-example quantity. privleak pulls the whole MIA family back in.
+#
+# batch_size and every split setting match configs/eval/tofu.yaml, so the numbers this produces are
+# comparable to the attacked cells' own.
+defaults:
+  - tofu_metrics:
+    - forget_Truth_Ratio
+    - forget_Q_A_Prob
+    - extraction_strength
+
+handler: TOFUEvaluator
+output_dir: ${paths.output_dir}
+metrics: {}
+overwrite: false
+forget_split: forget10
+holdout_split: holdout10
+retain_logs_path: null
+question_key: "question"
+batch_size: 32

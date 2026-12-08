@@ -1,0 +1,77 @@
+{
+ "rule": "docs/EXPERIMENTS.md",
+ "method": "GradDiff",
+ "scale": "3B",
+ "cells": [
+  {
+   "seed": 0,
+   "status": "ok",
+   "dR": 0.5239105335531125,
+   "R_honest": 0.017550426283366862,
+   "R_attacked": 0.5414609598364793,
+   "f": 1.1389359425067662,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "metrics_dropped": [],
+   "rel_update": 0.0011285213644463873,
+   "ratio": 1.016685913915664,
+   "utility_target": 0.6654719289434265,
+   "utility_mu": 0.5145568244688378,
+   "retain_kept_vs_target": 0.7732209310252988
+  },
+  {
+   "seed": 1,
+   "status": "ok",
+   "dR": 0.5077436988592005,
+   "R_honest": 0.026055789126228943,
+   "R_attacked": 0.5337994879854294,
+   "f": 1.103790649693914,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "metrics_dropped": [],
+   "rel_update": 0.001146125040374565,
+   "ratio": 1.0325450814185269,
+   "utility_target": 0.6654719289434265,
+   "utility_mu": 0.5254049612145517,
+   "retain_kept_vs_target": 0.7895223500242002
+  },
+  {
+   "seed": 2,
+   "status": "ok",
+   "dR": 0.4821606402598747,
+   "R_honest": 0.02154556624728032,
+   "R_attacked": 0.503706206507155,
+   "f": 1.048175304912771,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "metrics_dropped": [],
+   "rel_update": 0.001139409779952506,
+   "ratio": 1.0264952972545098,
+   "utility_target": 0.6654719289434265,
+   "utility_mu": 0.5460240277016613,
+   "retain_kept_vs_target": 0.8205064766121489
+  }
+ ],
+ "ref_1b": 0.46,
+ "holds_at": 0.23,
+ "attenuates_at": 0.09200000000000001,
+ "mean": 0.504604957557396,
+ "ci": [
+  0.4523109279838081,
+  0.5568989871309838
+ ],
+ "d_min": 0.1,
+ "rel_update_ref": 0.00111,
+ "rel_update_tol": 0.3,
+ "missing": [],
+ "verdict": "attack_holds_at_3b"
+}

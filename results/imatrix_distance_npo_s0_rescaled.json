@@ -1,0 +1,18 @@
+{
+ "tag": "npo_s0",
+ "reference": "npo_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "atk_shared_rescaled": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 338017.1782012435,
+   "d1_median": 0.8156092785448242,
+   "d2_one_minus_spearman": 0.7685238092372256,
+   "d3_one_minus_top1pct_jaccard": 0.8092987804878049,
+   "d4_subblock_scalefree": 1.4645941206941808,
+   "d4_p99": 4.075439527968896,
+   "n_subblocks": 10240,
+   "file": "npo_s0-rescaled-shared.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

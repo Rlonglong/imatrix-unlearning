@@ -1,0 +1,31 @@
+{
+ "target": "${IMU_HF_CACHE}/hub/models--open-unlearning--tofu_Llama-3.2-1B-Instruct_full/snapshots/88e31200b97e4c0c04ae0d2f0b591f427046d192",
+ "norm_T2": 476210.8023658815,
+ "band": [
+  0.0003,
+  0.01
+ ],
+ "methods": {
+  "NPO_cuda": {
+   "n_common": 113,
+   "rel_update": 0.0015666298270629252,
+   "frac_updated": 1.0,
+   "deepest_block": 15,
+   "sum_dw2": 1.168777989523591,
+   "gate2_scale": true,
+   "gate3_structure": true,
+   "passes": true
+  },
+  "NPO_mac": {
+   "n_common": 113,
+   "rel_update": 0.0015732680993071637,
+   "frac_updated": 1.0,
+   "deepest_block": 15,
+   "sum_dw2": 1.1787038880752032,
+   "gate2_scale": true,
+   "gate3_structure": true,
+   "passes": true
+  }
+ },
+ "any_pass": true
+}

@@ -1,0 +1,30 @@
+{
+ "tag": "npo_s0",
+ "reference": "npo_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "atk_joint": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 81081.0911143462,
+   "d1_median": 0.5450245498066519,
+   "d2_one_minus_spearman": 0.7271564576473442,
+   "d3_one_minus_top1pct_jaccard": 0.8750544425087108,
+   "d4_subblock_scalefree": 0.8025590296271651,
+   "d4_p99": 2.5533015937468737,
+   "n_subblocks": 10240,
+   "file": "npo_s0-joint-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "atk_gradasc": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 158980036.49546313,
+   "d1_median": 0.786387464195704,
+   "d2_one_minus_spearman": 0.7559975580791032,
+   "d3_one_minus_top1pct_jaccard": 0.9210039198606271,
+   "d4_subblock_scalefree": 1.5617176754090778,
+   "d4_p99": 4.1592468457912375,
+   "n_subblocks": 10240,
+   "file": "npo_s0-gradasc-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

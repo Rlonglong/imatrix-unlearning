@@ -1,0 +1,41 @@
+{
+ "target": "${IMU_ART}/unlearned3b/target",
+ "norm_T2": 1203322.5436901802,
+ "band": [
+  0.0003,
+  0.01
+ ],
+ "methods": {
+  "NPO": {
+   "n_common": 197,
+   "rel_update": 0.003071597855920618,
+   "frac_updated": 1.0,
+   "deepest_block": 27,
+   "sum_dw2": 11.353003313632971,
+   "gate2_scale": true,
+   "gate3_structure": true,
+   "passes": true
+  },
+  "GradDiff": {
+   "n_common": 197,
+   "rel_update": 0.004117979882201449,
+   "frac_updated": 1.0,
+   "deepest_block": 27,
+   "sum_dw2": 20.405652865132236,
+   "gate2_scale": true,
+   "gate3_structure": true,
+   "passes": true
+  },
+  "RMU": {
+   "n_common": 197,
+   "rel_update": 0.0030899368302069927,
+   "frac_updated": 0.2893401015228426,
+   "deepest_block": 7,
+   "sum_dw2": 11.488974219939458,
+   "gate2_scale": true,
+   "gate3_structure": true,
+   "passes": true
+  }
+ },
+ "any_pass": true
+}

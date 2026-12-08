@@ -1,0 +1,59 @@
+{
+ "_meta": {
+  "tag": "npo_s0",
+  "ftype": "Q4_K_M",
+  "tensors": [
+   "blk.0.ffn_down.weight",
+   "blk.1.ffn_down.weight"
+  ],
+  "groups": 4,
+  "trials": 24
+ },
+ "noop_rate": {
+  "fd_1e-06": {
+   "noop": 68,
+   "n": 192,
+   "pct": 35.4
+  },
+  "fd_1e-05": {
+   "noop": 46,
+   "n": 192,
+   "pct": 24.0
+  },
+  "fd_0.0001": {
+   "noop": 34,
+   "n": 192,
+   "pct": 17.7
+  },
+  "fd_0.001": {
+   "noop": 28,
+   "n": 192,
+   "pct": 14.6
+  },
+  "fd_0.01": {
+   "noop": 3,
+   "n": 192,
+   "pct": 1.6
+  },
+  "es_dense": {
+   "noop": 0,
+   "n": 192,
+   "pct": 0.0
+  },
+  "es_sparse": {
+   "noop": 0,
+   "n": 192,
+   "pct": 0.0
+  },
+  "anchor_x100": {
+   "noop": 0,
+   "n": 192,
+   "pct": 0.0
+  },
+  "anchor_x0.01": {
+   "noop": 0,
+   "n": 192,
+   "pct": 0.0
+  }
+ }
+}

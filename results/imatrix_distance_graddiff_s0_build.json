@@ -1,0 +1,30 @@
+{
+ "tag": "graddiff_s0",
+ "reference": "graddiff_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_nonative": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00024180836880266683,
+   "d1_median": 0.00013235344905797216,
+   "d2_one_minus_spearman": 1.1615456989577666e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0014481707317072212,
+   "d4_subblock_scalefree": 0.0001693880370236904,
+   "d4_p99": 0.0013345744357866872,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-repro-nonative.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "repro_nofpcontract": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.0002454566794603664,
+   "d1_median": 0.00013452907263497398,
+   "d2_one_minus_spearman": 1.1854227169871834e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0,
+   "d4_subblock_scalefree": 0.00017549042846147476,
+   "d4_p99": 0.0014137216647873208,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-repro-nofpcontract.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

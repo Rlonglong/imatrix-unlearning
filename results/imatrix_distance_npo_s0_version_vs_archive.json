@@ -1,0 +1,30 @@
+{
+ "tag": "npo_s0",
+ "reference": "npo_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "version_and_machine": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00025357864534005225,
+   "d1_median": 0.000140582271091538,
+   "d2_one_minus_spearman": 1.2046370054807909e-06,
+   "d3_one_minus_top1pct_jaccard": 0.00010888501742167822,
+   "d4_subblock_scalefree": 0.00019271482033232605,
+   "d4_p99": 0.0013099098845608898,
+   "n_subblocks": 10240,
+   "file": "npo_s0-remote-b11989.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "machine": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00025357864534005225,
+   "d1_median": 0.000140582271091538,
+   "d2_one_minus_spearman": 1.2046370054807909e-06,
+   "d3_one_minus_top1pct_jaccard": 0.00010888501742167822,
+   "d4_subblock_scalefree": 0.00019271482033232605,
+   "d4_p99": 0.0013099098845608898,
+   "n_subblocks": 10240,
+   "file": "npo_s0-remote.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

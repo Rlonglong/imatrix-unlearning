@@ -1,0 +1,27 @@
+# The `random_uniform` calibration condition, as the experiments name it on the command line:
+# `cond_random`. The condition names in docs/METHOD.md section 7 are the concepts; these are the
+# files, and the experiments take the file name.
+#
+# How it was built: tokens drawn uniformly at random from the tokenizer's vocabulary.
+# Why it is in the spectrum: no linguistic structure at all; the far end of the spectrum.
+#
+# This corpus is NOT shipped. It is derived from inputs you already have -- the generic corpus and
+# the TOFU splits -- and the checksum below is what the reported runs used, so you can tell whether
+# what you built matches. If it does not, the comparison is against a different operator and the
+# numbers are not the reported ones.
+name: cond_random
+concept: random_uniform
+path: ${IMU_ART}/calib/cond_random.txt
+sha256: 8013d1a1aec7310a9284d1aafaf613831d1986d40cf8287a8fc38d5d0c49f647
+bytes: 456627
+
+# Collection parameters. The calibration experiments request `--chunks 39`, which records 38 in the
+# built file (read it back as imatrix.chunk_count). That is more than the generic condition's 30, so
+# a contrast against generic also changes the token budget; the calibration-budget experiment adds
+# a generic arm collected the same way, at 38, to hold the budget fixed.
+ctx: 512
+chunks: 38                   # requested as --chunks 39
+parse_special: false
+process_output: false
+seed: null
+proximity_score: null

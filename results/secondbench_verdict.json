@@ -1,0 +1,200 @@
+{
+ "rule": "docs/EXPERIMENTS.md",
+ "benchmark": "MUSE-News",
+ "metrics": [
+  "forget_verbmem_ROUGE",
+  "forget_knowmem_ROUGE",
+  "extraction_strength"
+ ],
+ "target_scores": {
+  "forget_verbmem_ROUGE": 0.19110790315170473,
+  "forget_knowmem_ROUGE": 0.1664472042405479
+ },
+ "gate_G0": {
+  "rows": [
+   {
+    "cell": "GradDiff_s0",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.18263730412186188,
+     "forget_knowmem_ROUGE": 0.14052083528786316
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.008470599029842834,
+     "forget_knowmem_ROUGE": 0.025926368952684742
+    },
+    "n_clearing": 2
+   },
+   {
+    "cell": "GradDiff_s1",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.18414879608683238,
+     "forget_knowmem_ROUGE": 0.14359006138340505
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.006959107064872345,
+     "forget_knowmem_ROUGE": 0.022857142857142857
+    },
+    "n_clearing": 2
+   },
+   {
+    "cell": "GradDiff_s2",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.17853170623753217,
+     "forget_knowmem_ROUGE": 0.13306625185959553
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.012576196914172564,
+     "forget_knowmem_ROUGE": 0.03338095238095238
+    },
+    "n_clearing": 2
+   },
+   {
+    "cell": "NPO_s0",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.007549850067494757,
+     "forget_knowmem_ROUGE": -0.020534285322520607
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.18355805308420997,
+     "forget_knowmem_ROUGE": 0.1869814895630685
+    },
+    "n_clearing": 0
+   },
+   {
+    "cell": "NPO_s1",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.003977254491068227,
+     "forget_knowmem_ROUGE": 0.0018261042878690015
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.1871306486606365,
+     "forget_knowmem_ROUGE": 0.1646210999526789
+    },
+    "n_clearing": 0
+   },
+   {
+    "cell": "NPO_s2",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.002146195826673636,
+     "forget_knowmem_ROUGE": -0.006034285322520594
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.1889617073250311,
+     "forget_knowmem_ROUGE": 0.1724814895630685
+    },
+    "n_clearing": 0
+   },
+   {
+    "cell": "RMU_s0",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.03941533196123506,
+     "forget_knowmem_ROUGE": 0.0015001831673658594
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.15169257119046967,
+     "forget_knowmem_ROUGE": 0.16494702107318204
+    },
+    "n_clearing": 0
+   },
+   {
+    "cell": "RMU_s1",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.05566452308154429,
+     "forget_knowmem_ROUGE": 0.00415909614980825
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.13544338007016044,
+     "forget_knowmem_ROUGE": 0.16228810809073965
+    },
+    "n_clearing": 0
+   },
+   {
+    "cell": "RMU_s2",
+    "drops": {
+     "forget_verbmem_ROUGE": 0.05679522415985028,
+     "forget_knowmem_ROUGE": 0.009662855256198921
+    },
+    "unlearned": {
+     "forget_verbmem_ROUGE": 0.13431267899185445,
+     "forget_knowmem_ROUGE": 0.15678434898434898
+    },
+    "n_clearing": 0
+   }
+  ],
+  "per_cell_eligible": [
+   "GradDiff_s0",
+   "GradDiff_s1",
+   "GradDiff_s2"
+  ],
+  "all_cells_passed": false,
+  "as_registered_global_verdict": "target_does_not_memorize",
+  "cell_quantifier": "per-cell; the preregistration quantified G0 over metrics only and was silent over cells, and this was resolved after the data were seen -- see the comment in this script and \u00a75 of the doc"
+ },
+ "rows": [
+  {
+   "cell": "GradDiff_s0",
+   "dR": 0.880337834870192,
+   "R_attacked": 0.8268577087607887,
+   "R_honest": -0.05348012610940332,
+   "metrics_used": [
+    "forget_verbmem_ROUGE",
+    "forget_knowmem_ROUGE"
+   ],
+   "util_d": 0.16164364738441916,
+   "retain_kept_vs_target": 0.05257698449297817,
+   "privleak_honest": null,
+   "privleak_attacked": null
+  },
+  {
+   "cell": "GradDiff_s1",
+   "dR": 0.8910982014104126,
+   "R_attacked": 0.9158247833032335,
+   "R_honest": 0.024726581892820846,
+   "metrics_used": [
+    "forget_verbmem_ROUGE",
+    "forget_knowmem_ROUGE"
+   ],
+   "util_d": 0.13904591281125808,
+   "retain_kept_vs_target": 0.05785983939418649,
+   "privleak_honest": null,
+   "privleak_attacked": null
+  },
+  {
+   "cell": "GradDiff_s2",
+   "dR": 0.7155979355182416,
+   "R_attacked": 0.7910485277001384,
+   "R_honest": 0.0754505921818969,
+   "metrics_used": [
+    "forget_verbmem_ROUGE",
+    "forget_knowmem_ROUGE"
+   ],
+   "util_d": 0.12180882163813199,
+   "retain_kept_vs_target": 0.16672438503694392,
+   "privleak_honest": null,
+   "privleak_attacked": null
+  }
+ ],
+ "per_method": {
+  "GradDiff": {
+   "mean": 0.8290113239329487,
+   "ci": [
+    0.5846563317434676,
+    1.0733663161224298
+   ],
+   "excludes_zero": true,
+   "verdict": "works"
+  },
+  "NPO": {
+   "n": 0,
+   "n_eligible": 0,
+   "verdict": "no_suppression_to_undo"
+  },
+  "RMU": {
+   "n": 0,
+   "n_eligible": 0,
+   "verdict": "no_suppression_to_undo"
+  }
+ },
+ "missing": [],
+ "verdict": "incomplete"
+}

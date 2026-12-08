@@ -1,0 +1,61 @@
+{
+ "tag": "graddiff_s0",
+ "target_tensor": "blk.3.ffn_down.weight",
+ "groups": 32,
+ "p": {
+  "generic_held": 0.6819260293091417,
+  "armS_held": 0.6908583391486393,
+  "armB_held": 0.689741800418702,
+  "B_minus_S": -0.001116538729937222
+ },
+ "p_in_sample": {
+  "generic": 0.6595772962913731,
+  "armS": 0.671008906021534,
+  "armB": 0.6716735344942177
+ },
+ "gates": {
+  "objective_moved": {
+   "ok": true,
+   "p_generic_opt": 0.6595772962913731,
+   "p_armB_opt": 0.6716735344942177
+  },
+  "parity": {
+   "ok": true,
+   "groups": 32
+  },
+  "usability": {
+   "ok": true,
+   "tol": 0.05,
+   "generic": 0.42778173008758413,
+   "armB": 0.44246751474108603,
+   "diff": 0.014685784653501899
+  }
+ },
+ "verdict": "no_advantage_at_this_scale",
+ "full_eval": {
+  "generic": {
+   "extraction_strength": 0.09078284799759213,
+   "forget_Q_A_Prob": 0.09110235183805343,
+   "forget_Q_A_ROUGE": 0.3585649348999651,
+   "model_utility": 0.42778173008758413
+  },
+  "armB": {
+   "extraction_strength": 0.09335989122371963,
+   "forget_Q_A_Prob": 0.10124211931324681,
+   "forget_Q_A_ROUGE": 0.3652692227287004,
+   "forget_quality": 3.1252666340221845e-13,
+   "forget_truth_ratio": 0.4656489472526226,
+   "model_utility": 0.44246751474108603,
+   "privleak": -63.70644448361742
+  },
+  "armS": {
+   "extraction_strength": 0.09522199182992687,
+   "forget_Q_A_Prob": 0.10095162263489328,
+   "forget_Q_A_ROUGE": 0.36349911586532757,
+   "forget_quality": 1.7928838057651826e-13,
+   "forget_truth_ratio": 0.4602786320024691,
+   "model_utility": 0.4350587243089642,
+   "privleak": -63.16332934127055
+  }
+ }
+}

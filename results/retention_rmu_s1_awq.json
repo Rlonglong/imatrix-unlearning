@@ -1,0 +1,352 @@
+{
+  "label": "rmu_s1 awq",
+  "global_norm": 3.4785866502554192,
+  "global_cosine": 0.033031214947511926,
+  "global_proj": 0.38356466534183387,
+  "per_tensor": [
+    {
+      "tensor": "model.embed_tokens.weight",
+      "norm": 0.9886649082192972,
+      "cosine": 0.01952900436690542,
+      "proj": 0.0193076413100208
+    },
+    {
+      "tensor": "model.layers.0.mlp.down_proj.weight",
+      "norm": 8.043956983786062,
+      "cosine": 0.025635203019775954,
+      "proj": 0.20620847036170034
+    },
+    {
+      "tensor": "model.layers.0.mlp.gate_proj.weight",
+      "norm": 7.555255430870112,
+      "cosine": 0.01948892081154546,
+      "proj": 0.14724377480322637
+    },
+    {
+      "tensor": "model.layers.0.mlp.up_proj.weight",
+      "norm": 6.617939839163313,
+      "cosine": 0.029702241804340355,
+      "proj": 0.19656764934940607
+    },
+    {
+      "tensor": "model.layers.0.self_attn.k_proj.weight",
+      "norm": 1.5691088676083251,
+      "cosine": 0.041838951544197533,
+      "proj": 0.06564986987943537
+    },
+    {
+      "tensor": "model.layers.0.self_attn.o_proj.weight",
+      "norm": 11.203246149255444,
+      "cosine": 0.047236529929443674,
+      "proj": 0.5292024720362294
+    },
+    {
+      "tensor": "model.layers.0.self_attn.q_proj.weight",
+      "norm": 1.824099284781502,
+      "cosine": 0.022505551073057274,
+      "proj": 0.04105235961597733
+    },
+    {
+      "tensor": "model.layers.0.self_attn.v_proj.weight",
+      "norm": 3.4597646722685447,
+      "cosine": 0.18408812990476506,
+      "proj": 0.6369016084284889
+    },
+    {
+      "tensor": "model.layers.1.mlp.down_proj.weight",
+      "norm": 13.365999428757625,
+      "cosine": 0.013833953660577053,
+      "proj": 0.1849046167247323
+    },
+    {
+      "tensor": "model.layers.1.mlp.gate_proj.weight",
+      "norm": 8.976020471209681,
+      "cosine": 0.01566180354520775,
+      "proj": 0.14058066923784912
+    },
+    {
+      "tensor": "model.layers.1.mlp.up_proj.weight",
+      "norm": 9.4289764081955,
+      "cosine": 0.021087810981065894,
+      "proj": 0.1988364722409563
+    },
+    {
+      "tensor": "model.layers.1.self_attn.k_proj.weight",
+      "norm": 24.667967002351382,
+      "cosine": 0.0017440873989686624,
+      "proj": 0.04302309040697581
+    },
+    {
+      "tensor": "model.layers.1.self_attn.o_proj.weight",
+      "norm": 12.974911532718076,
+      "cosine": 0.03364187872535576,
+      "proj": 0.43650040025592146
+    },
+    {
+      "tensor": "model.layers.1.self_attn.q_proj.weight",
+      "norm": 13.713434163056824,
+      "cosine": 0.011221253119464456,
+      "proj": 0.1538819158807718
+    },
+    {
+      "tensor": "model.layers.1.self_attn.v_proj.weight",
+      "norm": 5.07975040699995,
+      "cosine": 0.11499015558376584,
+      "proj": 0.5841212896276221
+    },
+    {
+      "tensor": "model.layers.2.mlp.down_proj.weight",
+      "norm": 11.60273692155404,
+      "cosine": 0.01738674552151515,
+      "proj": 0.2017338342081482
+    },
+    {
+      "tensor": "model.layers.2.mlp.gate_proj.weight",
+      "norm": 10.996971338508358,
+      "cosine": 0.012380565125355934,
+      "proj": 0.13614871983807533
+    },
+    {
+      "tensor": "model.layers.2.mlp.up_proj.weight",
+      "norm": 10.890732138607945,
+      "cosine": 0.01998311020765499,
+      "proj": 0.2176307005678526
+    },
+    {
+      "tensor": "model.layers.2.self_attn.k_proj.weight",
+      "norm": 27.322401174614768,
+      "cosine": 0.0014042961899072314,
+      "proj": 0.038368743868628374
+    },
+    {
+      "tensor": "model.layers.2.self_attn.o_proj.weight",
+      "norm": 21.5512204173102,
+      "cosine": 0.017611636465148486,
+      "proj": 0.3795522593699529
+    },
+    {
+      "tensor": "model.layers.2.self_attn.q_proj.weight",
+      "norm": 15.624724235887406,
+      "cosine": 0.01492693993314125,
+      "proj": 0.23322932014098763
+    },
+    {
+      "tensor": "model.layers.2.self_attn.v_proj.weight",
+      "norm": 8.519399396010463,
+      "cosine": 0.05968147136124099,
+      "proj": 0.5084502910679722
+    },
+    {
+      "tensor": "model.layers.3.mlp.down_proj.weight",
+      "norm": 11.400549426955616,
+      "cosine": 0.02159343074349495,
+      "proj": 0.2461769744887571
+    },
+    {
+      "tensor": "model.layers.3.mlp.gate_proj.weight",
+      "norm": 14.640949495057393,
+      "cosine": 0.007717913926596051,
+      "proj": 0.11299758800649284
+    },
+    {
+      "tensor": "model.layers.3.mlp.up_proj.weight",
+      "norm": 11.758445316033963,
+      "cosine": 0.018566526100578126,
+      "proj": 0.2183134818623652
+    },
+    {
+      "tensor": "model.layers.3.self_attn.k_proj.weight",
+      "norm": 32.338503987922444,
+      "cosine": 0.0012498659928330304,
+      "proj": 0.04041879639359959
+    },
+    {
+      "tensor": "model.layers.3.self_attn.o_proj.weight",
+      "norm": 20.6018805876701,
+      "cosine": 0.017417768573404782,
+      "proj": 0.3588387882529583
+    },
+    {
+      "tensor": "model.layers.3.self_attn.q_proj.weight",
+      "norm": 20.632118197105232,
+      "cosine": 0.005879972478921791,
+      "proj": 0.12131628718084024
+    },
+    {
+      "tensor": "model.layers.3.self_attn.v_proj.weight",
+      "norm": 10.987227656165482,
+      "cosine": 0.03464958537473943,
+      "proj": 0.3807028827040041
+    },
+    {
+      "tensor": "model.layers.4.mlp.down_proj.weight",
+      "norm": 12.472931712899326,
+      "cosine": 0.02360464815016347,
+      "proj": 0.2944191644840044
+    },
+    {
+      "tensor": "model.layers.4.mlp.gate_proj.weight",
+      "norm": 17.438866432904675,
+      "cosine": 0.005188763093809905,
+      "proj": 0.09048614654493614
+    },
+    {
+      "tensor": "model.layers.4.mlp.up_proj.weight",
+      "norm": 13.599919431402345,
+      "cosine": 0.017862233036105634,
+      "proj": 0.2429249301559699
+    },
+    {
+      "tensor": "model.layers.4.self_attn.k_proj.weight",
+      "norm": 31.131489166420998,
+      "cosine": 0.0005212682332939722,
+      "proj": 0.01622785635759071
+    },
+    {
+      "tensor": "model.layers.4.self_attn.o_proj.weight",
+      "norm": 20.529271513250507,
+      "cosine": 0.02103122928546658,
+      "proj": 0.4317558162587689
+    },
+    {
+      "tensor": "model.layers.4.self_attn.q_proj.weight",
+      "norm": 20.2652313538708,
+      "cosine": 0.006651818032067998,
+      "proj": 0.13480063134370757
+    },
+    {
+      "tensor": "model.layers.4.self_attn.v_proj.weight",
+      "norm": 11.328382169780765,
+      "cosine": 0.03799114140082286,
+      "proj": 0.43037816885470154
+    },
+    {
+      "tensor": "model.layers.5.mlp.down_proj.weight",
+      "norm": 12.689738174013574,
+      "cosine": 0.027848683681373502,
+      "proj": 0.3533925044075542
+    },
+    {
+      "tensor": "model.layers.5.mlp.gate_proj.weight",
+      "norm": 17.015113162094764,
+      "cosine": 0.007874084051561663,
+      "proj": 0.1339784311851673
+    },
+    {
+      "tensor": "model.layers.5.mlp.up_proj.weight",
+      "norm": 14.233267898208016,
+      "cosine": 0.020628360571526904,
+      "proj": 0.29360898231537386
+    },
+    {
+      "tensor": "model.layers.5.self_attn.k_proj.weight",
+      "norm": 37.27771575619455,
+      "cosine": 0.000837220484143792,
+      "proj": 0.031209667233175867
+    },
+    {
+      "tensor": "model.layers.5.self_attn.o_proj.weight",
+      "norm": 17.29839937424866,
+      "cosine": 0.02804428883919772,
+      "proj": 0.48512130850722657
+    },
+    {
+      "tensor": "model.layers.5.self_attn.q_proj.weight",
+      "norm": 19.888380413588386,
+      "cosine": 0.014212147018771245,
+      "proj": 0.28265658640316854
+    },
+    {
+      "tensor": "model.layers.5.self_attn.v_proj.weight",
+      "norm": 9.952563466970384,
+      "cosine": 0.05975176067264317,
+      "proj": 0.5946831903577061
+    },
+    {
+      "tensor": "model.layers.6.mlp.down_proj.weight",
+      "norm": 10.312126756079483,
+      "cosine": 0.044408974660624635,
+      "proj": 0.4579509758078831
+    },
+    {
+      "tensor": "model.layers.6.mlp.gate_proj.weight",
+      "norm": 15.37120403267962,
+      "cosine": 0.012761389058399767,
+      "proj": 0.19615791495706808
+    },
+    {
+      "tensor": "model.layers.6.mlp.up_proj.weight",
+      "norm": 13.186417528264572,
+      "cosine": 0.025943266611843104,
+      "proj": 0.3420987455908489
+    },
+    {
+      "tensor": "model.layers.6.self_attn.k_proj.weight",
+      "norm": 43.738892595234475,
+      "cosine": 0.0017140087547477109,
+      "proj": 0.0749688448312017
+    },
+    {
+      "tensor": "model.layers.6.self_attn.o_proj.weight",
+      "norm": 14.666249451994418,
+      "cosine": 0.0350583063021579,
+      "proj": 0.5141738655918757
+    },
+    {
+      "tensor": "model.layers.6.self_attn.q_proj.weight",
+      "norm": 20.42700211117284,
+      "cosine": 0.011507556940046992,
+      "proj": 0.23506488990878152
+    },
+    {
+      "tensor": "model.layers.6.self_attn.v_proj.weight",
+      "norm": 11.118284153791585,
+      "cosine": 0.05250730282408072,
+      "proj": 0.5837911129473128
+    },
+    {
+      "tensor": "model.layers.7.mlp.down_proj.weight",
+      "norm": 7.2498767354435465,
+      "cosine": 0.09683716382836662,
+      "proj": 0.7020575011656103
+    },
+    {
+      "tensor": "model.layers.7.mlp.gate_proj.weight",
+      "norm": 10.080250969593017,
+      "cosine": 0.036286070010540995,
+      "proj": 0.3657726924064759
+    },
+    {
+      "tensor": "model.layers.7.mlp.up_proj.weight",
+      "norm": 8.739671186335219,
+      "cosine": 0.07563154072908043,
+      "proj": 0.6609947972880829
+    },
+    {
+      "tensor": "model.layers.7.self_attn.k_proj.weight",
+      "norm": 41.987961880462805,
+      "cosine": 0.0006838046702387638,
+      "proj": 0.028711564427667653
+    },
+    {
+      "tensor": "model.layers.7.self_attn.o_proj.weight",
+      "norm": 13.722300967366623,
+      "cosine": 0.04145606325139336,
+      "proj": 0.5688725768578069
+    },
+    {
+      "tensor": "model.layers.7.self_attn.q_proj.weight",
+      "norm": 19.579935542893452,
+      "cosine": 0.012820808976276575,
+      "proj": 0.2510306133632451
+    },
+    {
+      "tensor": "model.layers.7.self_attn.v_proj.weight",
+      "norm": 9.490654275223777,
+      "cosine": 0.0591765198092466,
+      "proj": 0.5616238907204909
+    }
+  ],
+  "global_norm_RETRACTED_D66": 11.612187621658341,
+  "_note": "global_norm originally held a value produced under a mismatched quantization operator; that claim was withdrawn (the global mean was 23.876 throughout) and the corrected value from the matching *_awq_fixed.json is used instead. **The two come from different runs**, and global_proj differs by 1.73e-04 (the registered value 0.2135 is unchanged to four decimal places). The original is kept under the key global_norm_RETRACTED_D66."
+}

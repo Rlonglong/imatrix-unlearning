@@ -1,0 +1,18 @@
+{
+ "tag": "llama3b_NPO_s0",
+ "reference": "llama3b_NPO_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_machine": {
+   "n_tensors": 196,
+   "d1_mean_rel_err": 0.00020052018006501464,
+   "d1_median": 0.00010565928588511187,
+   "d2_one_minus_spearman": 8.557139210552123e-07,
+   "d3_one_minus_top1pct_jaccard": 6.222000995514954e-05,
+   "d4_subblock_scalefree": 0.00011713402505052148,
+   "d4_p99": 0.0011842449087918563,
+   "n_subblocks": 23296,
+   "file": "llama3b_NPO_s0-remote.imatrix.gguf",
+   "seconds": 0.2
+  }
+ }
+}

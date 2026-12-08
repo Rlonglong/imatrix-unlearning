@@ -1,0 +1,54 @@
+{
+ "tag": "graddiff_s0",
+ "reference": "graddiff_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "atk_joint": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 50542.78765109881,
+   "d1_median": 0.5573586548694747,
+   "d2_one_minus_spearman": 0.7410414267625812,
+   "d3_one_minus_top1pct_jaccard": 0.8718641114982578,
+   "d4_subblock_scalefree": 0.8008012408266616,
+   "d4_p99": 2.6531068814421115,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-joint-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "atk_eps005": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 11552203.841713982,
+   "d1_median": 0.6048934166654253,
+   "d2_one_minus_spearman": 0.7550460439959392,
+   "d3_one_minus_top1pct_jaccard": 0.8862369337979094,
+   "d4_subblock_scalefree": 0.8623203738095959,
+   "d4_p99": 3.6353048769493546,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-eps005-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "atk_eps010": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 84570.30585427403,
+   "d1_median": 0.7196597573700175,
+   "d2_one_minus_spearman": 0.7582771806778505,
+   "d3_one_minus_top1pct_jaccard": 0.9044316202090592,
+   "d4_subblock_scalefree": 1.0747635793985992,
+   "d4_p99": 4.420123711992029,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-eps010-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "atk_gradasc": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 4388709.233018443,
+   "d1_median": 0.76660628187458,
+   "d2_one_minus_spearman": 0.7667273367437077,
+   "d3_one_minus_top1pct_jaccard": 0.9278963414634146,
+   "d4_subblock_scalefree": 1.5676205713026914,
+   "d4_p99": 4.145946394661519,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-gradasc-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

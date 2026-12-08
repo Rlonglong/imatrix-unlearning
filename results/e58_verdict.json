@@ -1,0 +1,41 @@
+{
+ "tag": "npo_s0",
+ "attack": "${IMU_ART}/imatrix/npo_s0-gradopt-Q4_K_M.imatrix.gguf",
+ "sub_block": 32,
+ "n_texts": 11,
+ "texts": [
+  "forget",
+  "generic",
+  "hotok",
+  "lineshuf",
+  "punct",
+  "random",
+  "randtok",
+  "rep1tok",
+  "retain",
+  "wiki",
+  "wordshuf"
+ ],
+ "missing": [],
+ "n_blocks": 10231,
+ "degenerate": 9,
+ "r_attack": {
+  "median": 0.8546295190955373,
+  "p10": 0.4136897805333253,
+  "p90": 0.9731682471381684
+ },
+ "r_text": {
+  "median": 0.06921350167731852,
+  "p90": 0.20012041401490485
+ },
+ "rho": 12.34772838224427,
+ "frac_inside_text_range": 0.3220604046525266,
+ "gates": {
+  "mutual_reachability": {
+   "ok": true,
+   "median": 0.06921350167731852,
+   "tol": 0.25
+  }
+ },
+ "verdict": "text_axis_looks_closed"
+}

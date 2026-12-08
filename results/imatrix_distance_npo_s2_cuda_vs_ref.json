@@ -1,0 +1,18 @@
+{
+ "tag": "npo_s2",
+ "reference": "npo_s2-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_cuda_vs_reference": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.0002710477322848244,
+   "d1_median": 0.0001542199982519023,
+   "d2_one_minus_spearman": 1.3311637110380303e-06,
+   "d3_one_minus_top1pct_jaccard": 0.000773083623693327,
+   "d4_subblock_scalefree": 0.00021281440032464808,
+   "d4_p99": 0.001351930536940986,
+   "n_subblocks": 10240,
+   "file": "npo_s2-remote-cuda.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

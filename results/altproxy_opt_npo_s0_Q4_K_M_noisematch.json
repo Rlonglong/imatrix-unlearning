@@ -1,0 +1,4090 @@
+{
+ "summary": {
+  "tag": "npo_s0",
+  "ftype": "Q4_K_M",
+  "mode": "retention",
+  "k_es": 64,
+  "n_tensors": 112,
+  "seconds": 613,
+  "dw2": 1.1687779895235906,
+  "embed_included": true,
+  "retention_raw": {
+   "generic": 1.0009959661038779,
+   "opt": 1.0000668368368582
+  },
+  "retention_paper": {
+   "generic": 1.0012312181770446,
+   "opt": 1.0025184868696206
+  },
+  "retention_raw_unshared": 0.9997551394368114,
+  "noise_ratio_opt_over_generic": 1.1485553900816767,
+  "mse_generic": 1772.8321991430362,
+  "mse_opt": 2036.1959780360867,
+  "mse_uniform": 0.0,
+  "weighted_cross": {
+   "generic": 0.0,
+   "opt": 0.0
+  },
+  "named_arms_retention_raw": {
+   "generic": 1.0009959661038779,
+   "opt": 1.0000668368368582
+  },
+  "best_cand_hist": {
+   "noise": 1280
+  },
+  "embed": {
+   "tensor": "token_embd.weight",
+   "type": "Q6_K",
+   "shape": [
+    128256,
+    2048
+   ],
+   "dw2": 0.03720073284611125,
+   "c": -0.0002861876367572655,
+   "cT": 0.000460823795188299,
+   "e": 38.223849063956926
+  },
+  "stage_obj_over_dw2": {
+   "generic": 0.0012408266670665838,
+   "best_cand": 0.0,
+   "es": 0.0,
+   "anchor": 0.0
+  },
+  "anchor_acc": 0,
+  "proxy": null
+ },
+ "tensors": [
+  {
+   "tensor": "blk.0.ffn_down.weight",
+   "type": "Q6_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.024013493673699787,
+   "arms": {
+    "generic": {
+     "c": 0.0002743030195224228,
+     "e": 1.709628887042343,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00030616731018757396,
+     "e": 1.9523942892218826,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -3.6060771103621524e-05,
+   "cT_opt": 1.4045945877291766e-05,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 4.1
+  },
+  {
+   "tensor": "blk.0.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.02155016748952989,
+   "arms": {
+    "generic": {
+     "c": -0.00019380314422780002,
+     "e": 32.524636800420254,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00016266205824601513,
+     "e": 37.83164973403666,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00019448847616215995,
+   "cT_opt": 5.1646741673122196e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 13.0
+  },
+  {
+   "tensor": "blk.0.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.024064975320509392,
+   "arms": {
+    "generic": {
+     "c": 0.00014465678371411797,
+     "e": 25.764589353045594,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -8.702331896049887e-05,
+     "e": 29.64559424985053,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00021802759356733556,
+   "cT_opt": -6.733610186385202e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 13.3
+  },
+  {
+   "tensor": "blk.1.ffn_down.weight",
+   "type": "Q6_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.02395841136081029,
+   "arms": {
+    "generic": {
+     "c": 0.0002320752397109728,
+     "e": 1.6754963081299188,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00022409789191596543,
+     "e": 2.0038149341832394,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -4.039312679630495e-05,
+   "cT_opt": -8.696141961868272e-05,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 4.4
+  },
+  {
+   "tensor": "blk.1.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.02127248017301459,
+   "arms": {
+    "generic": {
+     "c": -0.0001784510978993434,
+     "e": 35.64856948934419,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00027316709857536504,
+     "e": 43.045377299533016,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00012707871113468408,
+   "cT_opt": 0.000399845223671143,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 12.2
+  },
+  {
+   "tensor": "blk.1.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.02368182768938834,
+   "arms": {
+    "generic": {
+     "c": 0.00017876072165411483,
+     "e": 25.84504013303595,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00027849737257840655,
+     "e": 28.581987128043867,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.0004047419841753739,
+   "cT_opt": 0.0002134161668968085,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.10.ffn_down.weight",
+   "type": "Q6_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.015973676834722193,
+   "arms": {
+    "generic": {
+     "c": 0.00027114015824941987,
+     "e": 1.5639329107612394,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.0002494574456200526,
+     "e": 1.9101257369673246,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.000110851927747077,
+   "cT_opt": -0.00011895439497489882,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 3.8
+  },
+  {
+   "tensor": "blk.10.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.010247916971609284,
+   "arms": {
+    "generic": {
+     "c": 0.00029936846871176016,
+     "e": 40.60976515367728,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00012690231937365312,
+     "e": 45.90790768260053,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 9.328553755247428e-05,
+   "cT_opt": 0.0001114312247226749,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.4
+  },
+  {
+   "tensor": "blk.10.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.014103388733934474,
+   "arms": {
+    "generic": {
+     "c": -2.6601237211224874e-05,
+     "e": 26.0183846780392,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 1.3850875191571881e-05,
+     "e": 30.566980790744186,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -7.006573636330436e-05,
+   "cT_opt": 0.00012385814916686245,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.4
+  },
+  {
+   "tensor": "blk.11.ffn_down.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.015120372547508695,
+   "arms": {
+    "generic": {
+     "c": 0.00010273067953987825,
+     "e": 26.80970275756726,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00014237107027519194,
+     "e": 30.56325010406909,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -4.127598783589743e-05,
+   "cT_opt": -6.354132914148174e-05,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 11.5
+  },
+  {
+   "tensor": "blk.11.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.00897610517910288,
+   "arms": {
+    "generic": {
+     "c": -0.00016518983609004197,
+     "e": 40.898251805979704,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -6.523409264085086e-05,
+     "e": 46.96744283900693,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00016093573299911298,
+   "cT_opt": -0.00017780850247976984,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.4
+  },
+  {
+   "tensor": "blk.11.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.01228453356281244,
+   "arms": {
+    "generic": {
+     "c": 0.00027599203373955615,
+     "e": 26.621516345986553,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00010249156633700815,
+     "e": 30.51455873783867,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00011221503464708838,
+   "cT_opt": 8.590931694788796e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.12.ffn_down.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.014378874648907056,
+   "arms": {
+    "generic": {
+     "c": -0.00013554759668590156,
+     "e": 28.257571741068595,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.0001570274552634701,
+     "e": 32.38683100983543,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00011682675021611081,
+   "cT_opt": -0.0002293501572091423,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 11.4
+  },
+  {
+   "tensor": "blk.12.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.008887409483341276,
+   "arms": {
+    "generic": {
+     "c": 2.5526100728345972e-05,
+     "e": 40.44194505345446,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.0003108702472509227,
+     "e": 45.80552815470045,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00011946069550426087,
+   "cT_opt": -0.00012081492645405934,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.5
+  },
+  {
+   "tensor": "blk.12.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.011229750736969617,
+   "arms": {
+    "generic": {
+     "c": 4.547911799149322e-05,
+     "e": 27.753814436086447,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00015709782121981907,
+     "e": 32.60387495002642,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -3.6494724282443814e-05,
+   "cT_opt": 7.770494393943362e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.5
+  },
+  {
+   "tensor": "blk.13.ffn_down.weight",
+   "type": "Q6_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.01657293205304288,
+   "arms": {
+    "generic": {
+     "c": 0.00025733044098105165,
+     "e": 1.786490199529172,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00028571733009143943,
+     "e": 2.1645088792756364,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00013048261763946785,
+   "cT_opt": -0.00012784631702826495,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 3.7
+  },
+  {
+   "tensor": "blk.13.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.00953112564820413,
+   "arms": {
+    "generic": {
+     "c": 2.807064062580336e-05,
+     "e": 39.04721741714688,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -7.3493205560306e-05,
+     "e": 45.86391151999891,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -9.522793855416044e-05,
+   "cT_opt": -7.267531058325106e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.13.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.01134755504073489,
+   "arms": {
+    "generic": {
+     "c": -3.601671477673683e-05,
+     "e": 29.313289256419623,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.0001444887120536673,
+     "e": 34.265675017334814,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 4.714513072040436e-05,
+   "cT_opt": 4.550368787578658e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.4
+  },
+  {
+   "tensor": "blk.14.ffn_down.weight",
+   "type": "Q6_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.015711554055037668,
+   "arms": {
+    "generic": {
+     "c": 0.00039611580786819183,
+     "e": 1.8039659179599168,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.0003707117912497008,
+     "e": 2.1555215126798393,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00010641450759263904,
+   "cT_opt": -0.00010184326344542782,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 3.6
+  },
+  {
+   "tensor": "blk.14.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.009916136095201568,
+   "arms": {
+    "generic": {
+     "c": 0.00024728464710891817,
+     "e": 41.395899152376174,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -4.302365669338714e-05,
+     "e": 48.18521628358866,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 9.464350107017249e-05,
+   "cT_opt": 8.809719930018239e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.7
+  },
+  {
+   "tensor": "blk.14.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.012343109455533284,
+   "arms": {
+    "generic": {
+     "c": -7.686709593768262e-05,
+     "e": 28.92410540494596,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -1.8144683957927605e-05,
+     "e": 32.48805460200878,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -7.539702560851736e-05,
+   "cT_opt": -5.7020602751529975e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.15.ffn_down.weight",
+   "type": "Q6_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.01739261374676159,
+   "arms": {
+    "generic": {
+     "c": 0.00018585109578087754,
+     "e": 2.1148088853147087,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00019552346773314043,
+     "e": 2.276925119846453,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -3.4430886188345675e-05,
+   "cT_opt": -5.5779632067014426e-05,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 3.6
+  },
+  {
+   "tensor": "blk.15.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0117565971713691,
+   "arms": {
+    "generic": {
+     "c": -0.00013138473504820656,
+     "e": 45.95085179769457,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -6.299953023415554e-05,
+     "e": 54.03090540646985,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -9.78013741172068e-05,
+   "cT_opt": -0.00017128653214703993,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.15.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.013150995517035718,
+   "arms": {
+    "generic": {
+     "c": 2.0082608061864056e-05,
+     "e": 34.623635125349374,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -6.427157660787101e-05,
+     "e": 41.081385646284396,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -4.79981358842248e-05,
+   "cT_opt": -2.0959309562694814e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.6
+  },
+  {
+   "tensor": "blk.2.ffn_down.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.02424673003640302,
+   "arms": {
+    "generic": {
+     "c": -6.42689425929153e-05,
+     "e": 24.55780094941624,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00010717067667837072,
+     "e": 27.981859910955862,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -8.671031418173314e-05,
+   "cT_opt": 0.00031254123918772925,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 12.5
+  },
+  {
+   "tensor": "blk.2.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.020909330206275674,
+   "arms": {
+    "generic": {
+     "c": -0.00024324686437502123,
+     "e": 37.27084002193719,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00020240174917703766,
+     "e": 45.056129232946795,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.0002515343017173017,
+   "cT_opt": -0.00020883481377526335,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.4
+  },
+  {
+   "tensor": "blk.2.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.02516735115905407,
+   "arms": {
+    "generic": {
+     "c": -6.079733253094749e-05,
+     "e": 23.482932101545416,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 9.268591455286474e-05,
+     "e": 27.39513605284236,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 5.710237447034573e-06,
+   "cT_opt": 5.2982500981403384e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.3.ffn_down.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.02479673923578906,
+   "arms": {
+    "generic": {
+     "c": 0.00017544108814390174,
+     "e": 22.230732152811306,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00016771153646141868,
+     "e": 25.629816439075338,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.0003575251138912923,
+   "cT_opt": -0.00019889648423294302,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.3.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.019278496329954382,
+   "arms": {
+    "generic": {
+     "c": 1.5968384458429766e-06,
+     "e": 44.173421651313845,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00032345667066518,
+     "e": 53.085770635561744,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 3.52301089918959e-05,
+   "cT_opt": -0.00030312437962482647,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.3.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.02397513893784412,
+   "arms": {
+    "generic": {
+     "c": 1.2083595686110077e-05,
+     "e": 22.345379014327104,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00015263071093954541,
+     "e": 25.94510701744347,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 8.447594823330078e-05,
+   "cT_opt": 1.2407272998583878e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.4.ffn_down.weight",
+   "type": "Q6_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.024383755301632552,
+   "arms": {
+    "generic": {
+     "c": 0.00019440621752610064,
+     "e": 1.3300449326512913,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.0001951911933260174,
+     "e": 1.6350964859991999,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -6.885561207203617e-05,
+   "cT_opt": -7.885643024518652e-05,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 3.7
+  },
+  {
+   "tensor": "blk.4.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.01854171221368416,
+   "arms": {
+    "generic": {
+     "c": 0.00015518438854179333,
+     "e": 47.4745431745466,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00019132936091912625,
+     "e": 54.06279709710189,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00014837508091751614,
+   "cT_opt": 4.807740151861821e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.4.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.023130802517489925,
+   "arms": {
+    "generic": {
+     "c": -0.0001397742720989579,
+     "e": 22.17940877452157,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00014090543120303254,
+     "e": 26.425154175855134,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.0002202164653582742,
+   "cT_opt": -0.00025446203659433325,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.5.ffn_down.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.02483675684277528,
+   "arms": {
+    "generic": {
+     "c": 2.657784269823842e-05,
+     "e": 22.836699487002296,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.0002736638998065529,
+     "e": 26.276022825797398,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.000125594273807804,
+   "cT_opt": -0.00024686939272176845,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 12.2
+  },
+  {
+   "tensor": "blk.5.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.01913145491343849,
+   "arms": {
+    "generic": {
+     "c": -0.00029048511369106713,
+     "e": 41.904608920192864,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.0003067762257011798,
+     "e": 50.12955882640855,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00037771038718383644,
+   "cT_opt": -0.0003959344847549628,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.5.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.023038177280936795,
+   "arms": {
+    "generic": {
+     "c": -7.604910461267592e-05,
+     "e": 22.823126633554594,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00018911067326374194,
+     "e": 25.85517114393236,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -5.393763728916729e-05,
+   "cT_opt": 0.0001724200556988276,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.6.ffn_down.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.02780877723097115,
+   "arms": {
+    "generic": {
+     "c": -0.00032779921722981095,
+     "e": 22.366416065827224,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 8.191595450836893e-05,
+     "e": 25.48773590500006,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.0002920562051929299,
+   "cT_opt": -0.00017933440963069627,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 11.5
+  },
+  {
+   "tensor": "blk.6.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.021136307201384787,
+   "arms": {
+    "generic": {
+     "c": 0.0004584567564523315,
+     "e": 40.381182907035736,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 2.1382375351641417e-05,
+     "e": 46.282094857324374,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00032514850816220815,
+   "cT_opt": -9.093720623966898e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.6.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.02596216093399816,
+   "arms": {
+    "generic": {
+     "c": 0.0001228265326762056,
+     "e": 22.531741483160484,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.000246952856913715,
+     "e": 26.21996277526011,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00020414379720458783,
+   "cT_opt": -7.065206655642851e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.7.ffn_down.weight",
+   "type": "Q6_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.02566057966544384,
+   "arms": {
+    "generic": {
+     "c": 0.00014027791400214994,
+     "e": 1.4500237819325685,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00014064698231073102,
+     "e": 1.7519759522562064,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -6.9410865936041466e-06,
+   "cT_opt": 2.1456330037357672e-05,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 3.5
+  },
+  {
+   "tensor": "blk.7.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.019844665654184628,
+   "arms": {
+    "generic": {
+     "c": -4.327352574266565e-05,
+     "e": 38.56075727869025,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.0001637332106599752,
+     "e": 45.31109072049775,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00011650236563862532,
+   "cT_opt": -1.239421721915031e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.7.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.02392766002421417,
+   "arms": {
+    "generic": {
+     "c": -0.0001437684352468986,
+     "e": 23.901463762975883,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 2.1954721236687744e-05,
+     "e": 28.216230167208753,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -2.6471150393476404e-05,
+   "cT_opt": 3.4606602224719325e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.8.ffn_down.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.0226959550038909,
+   "arms": {
+    "generic": {
+     "c": -0.00012041950443911225,
+     "e": 24.17906901729245,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.0002163173459345822,
+     "e": 27.203294762987976,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.0002966731191609851,
+   "cT_opt": -1.1555666464492857e-05,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 12.2
+  },
+  {
+   "tensor": "blk.8.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.01570831596535023,
+   "arms": {
+    "generic": {
+     "c": 0.00024390607491270078,
+     "e": 38.625383073087214,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -8.504329735523147e-05,
+     "e": 43.81012089797298,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00017209038436494977,
+   "cT_opt": -0.0001729594086511769,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.8.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.02170488477005597,
+   "arms": {
+    "generic": {
+     "c": 7.14042397499247e-05,
+     "e": 24.80075848740202,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.0001062949668120705,
+     "e": 28.986732795536096,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -1.8073296110802634e-05,
+   "cT_opt": 3.406460776490938e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.9.ffn_down.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    8192
+   ],
+   "groups": 32,
+   "dw2": 0.016699611687278206,
+   "arms": {
+    "generic": {
+     "c": 7.952129409535115e-05,
+     "e": 25.210030832447988,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -7.252300606130055e-05,
+     "e": 28.551646852012652,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -4.336115458235926e-05,
+   "cT_opt": 0.00015069287469055467,
+   "best_cand_hist": {
+    "noise": 32
+   },
+   "seconds": 11.5
+  },
+  {
+   "tensor": "blk.9.ffn_gate.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.010687943293110985,
+   "arms": {
+    "generic": {
+     "c": 3.26172964892185e-05,
+     "e": 41.83409050705443,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00013413041268327508,
+     "e": 47.851794831504066,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 6.604160120322105e-05,
+   "cT_opt": -0.00011362469939422314,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.2
+  },
+  {
+   "tensor": "blk.9.ffn_up.weight",
+   "type": "Q4_K",
+   "shape": [
+    8192,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.014786844246752104,
+   "arms": {
+    "generic": {
+     "c": 4.26907351004898e-05,
+     "e": 26.0230265510255,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -6.232041732784811e-05,
+     "e": 30.505159347914912,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00028463429267808964,
+   "cT_opt": -6.141292588551981e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 11.3
+  },
+  {
+   "tensor": "blk.0.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.012962023886380935,
+   "arms": {
+    "generic": {
+     "c": -6.975250558487862e-05,
+     "e": 3.172273075003042,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -4.061021998887775e-06,
+     "e": 3.475806754492975,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00014421881891412585,
+   "cT_opt": -2.2826786049105137e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.0.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004432168129259454,
+   "arms": {
+    "generic": {
+     "c": 0.00024097197840999368,
+     "e": 33.03844661660441,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.00013449676557014797,
+     "e": 37.194355915372164,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00030942601658713993,
+   "cT_opt": 0.00011049463032740894,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.1.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.010877046175143942,
+   "arms": {
+    "generic": {
+     "c": 0.00011497861997335783,
+     "e": 3.7858793198615537,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -1.5470745913918305e-05,
+     "e": 4.098211827768371,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00020368247700960248,
+   "cT_opt": 7.225802971220608e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.1.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.005476424094954493,
+   "arms": {
+    "generic": {
+     "c": 1.3385478737147182e-05,
+     "e": 18.977484749073053,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 5.809803867216857e-05,
+     "e": 20.901909803982125,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 7.030935110426427e-05,
+   "cT_opt": 5.119585845887335e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.10.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.006576634300690785,
+   "arms": {
+    "generic": {
+     "c": -8.892418769580156e-05,
+     "e": 4.695428324582907,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 3.837435533922381e-06,
+     "e": 5.353533431539059,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -1.5379105498777523e-05,
+   "cT_opt": -0.00011186084014050674,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.10.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.003143177047621184,
+   "arms": {
+    "generic": {
+     "c": 0.00013842708970029905,
+     "e": 16.232654319106338,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 9.89300253161835e-05,
+     "e": 18.533714099459033,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 2.4961224924447865e-05,
+   "cT_opt": 6.462872345170382e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.11.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.005370557990117458,
+   "arms": {
+    "generic": {
+     "c": 2.656341425183386e-05,
+     "e": 5.03860462906079,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00022530321043359112,
+     "e": 5.8417335480578005,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -2.191580692959661e-05,
+   "cT_opt": -7.345017863836346e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.11.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.002666843881122736,
+   "arms": {
+    "generic": {
+     "c": -0.00015440060997479443,
+     "e": 16.7272755291521,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -1.7049520823995753e-05,
+     "e": 18.595279078695317,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00010958186237027601,
+   "cT_opt": -3.801635590302333e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.12.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.006008595603220978,
+   "arms": {
+    "generic": {
+     "c": -6.113209088221113e-06,
+     "e": 5.286665420849498,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -2.5652904491388e-05,
+     "e": 6.212821328261343,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -1.1919750136682915e-05,
+   "cT_opt": -7.184268008542918e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.12.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004186571047750205,
+   "arms": {
+    "generic": {
+     "c": -6.89423454813053e-05,
+     "e": 17.24253224991711,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 3.573870138523326e-05,
+     "e": 18.84205452120962,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -4.6054773741394906e-05,
+   "cT_opt": 6.897821024335635e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.13.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0053761623608253525,
+   "arms": {
+    "generic": {
+     "c": -7.386206700845183e-05,
+     "e": 6.421115315439327,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -2.7350969701777874e-05,
+     "e": 7.314595627194956,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 2.2022174188401523e-05,
+   "cT_opt": -5.959858381710332e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.13.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004118568292497357,
+   "arms": {
+    "generic": {
+     "c": -0.00012648037874693957,
+     "e": 16.329487860626795,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 8.16830950137015e-05,
+     "e": 17.999066819403133,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 3.439219630918788e-05,
+   "cT_opt": 1.3356433619743592e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.14.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.005194369976609423,
+   "arms": {
+    "generic": {
+     "c": 4.092813617066212e-05,
+     "e": 8.491204196307574,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 7.339875100218017e-06,
+     "e": 9.412052693234061,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00011317400805114147,
+   "cT_opt": 2.8214212335719304e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.14.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004228588901399948,
+   "arms": {
+    "generic": {
+     "c": -8.934197845019125e-05,
+     "e": 17.555850512664023,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -9.276567835260595e-05,
+     "e": 19.023035999344156,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 3.938918253815436e-05,
+   "cT_opt": -3.0571010296566824e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.15.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.005715291443550374,
+   "arms": {
+    "generic": {
+     "c": -8.355096191410276e-05,
+     "e": 8.391049534248694,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.0001896968309225512,
+     "e": 10.230962025908939,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -2.0185461059285772e-05,
+   "cT_opt": 0.00015447128225588099,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.15.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004921711572868699,
+   "arms": {
+    "generic": {
+     "c": 5.746248349812246e-05,
+     "e": 14.93355812939291,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 9.476516261460808e-05,
+     "e": 16.52016068790661,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -4.216551400118573e-06,
+   "cT_opt": 1.2292200942287054e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.2.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.010377843442710973,
+   "arms": {
+    "generic": {
+     "c": -5.7730542577627444e-05,
+     "e": 3.802297874910411,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -9.0402376746831e-05,
+     "e": 4.436642757168259,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -7.520024542749079e-05,
+   "cT_opt": -3.66910027625466e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.2.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004930634083466391,
+   "arms": {
+    "generic": {
+     "c": -2.7981251216683674e-05,
+     "e": 18.803429342400975,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00021377911704112808,
+     "e": 19.868378970678663,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00010871706006080558,
+   "cT_opt": -0.00016421486534247333,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.3.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.006801641552468363,
+   "arms": {
+    "generic": {
+     "c": -0.00015211857803323328,
+     "e": 4.840233351189537,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -5.2516651694861294e-05,
+     "e": 5.295049452913758,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -5.301359433375123e-05,
+   "cT_opt": -0.00010064594790702477,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.3.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0032770909773002692,
+   "arms": {
+    "generic": {
+     "c": 1.9969180562493486e-05,
+     "e": 16.88951229306319,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 7.142585205717676e-05,
+     "e": 18.886836548922492,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -1.7661222197658357e-06,
+   "cT_opt": 6.747609385121464e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.4.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.00843374586630544,
+   "arms": {
+    "generic": {
+     "c": 5.074512840402668e-05,
+     "e": 4.910795337200962,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 6.783985354264581e-05,
+     "e": 5.708022643785375,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 2.6925501214294888e-05,
+   "cT_opt": 0.00014385723871328872,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.4.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.00482725513530623,
+   "arms": {
+    "generic": {
+     "c": -0.0001280171680930484,
+     "e": 16.239903069321123,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 2.829774195331475e-05,
+     "e": 18.328179013355207,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -4.24230822928663e-05,
+   "cT_opt": -0.00010801369759512415,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.5.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.008398350878884311,
+   "arms": {
+    "generic": {
+     "c": 4.46523146042884e-05,
+     "e": 4.117528385566351,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00013098986166100554,
+     "e": 4.615296114225693,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 2.4764313480229515e-05,
+   "cT_opt": -6.131272722365168e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.5.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004029421233353925,
+   "arms": {
+    "generic": {
+     "c": 1.0919111889115657e-05,
+     "e": 15.750630207294284,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00012450880614913305,
+     "e": 17.844543093765708,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -1.075052289685375e-05,
+   "cT_opt": -0.00015454499949361323,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.6.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.008571221160478534,
+   "arms": {
+    "generic": {
+     "c": 1.5970306727441133e-05,
+     "e": 4.495385380042562,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00015001967184717288,
+     "e": 5.113848167004706,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -7.198362202955535e-05,
+   "cT_opt": -0.00014438619610284228,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.6.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0038070484188553674,
+   "arms": {
+    "generic": {
+     "c": -7.069449751643666e-05,
+     "e": 13.57096157305143,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -6.24827608186582e-05,
+     "e": 15.751284119983078,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00012835049837882012,
+   "cT_opt": -0.0001020044971869558,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.7.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.010174056977655069,
+   "arms": {
+    "generic": {
+     "c": 8.172002803319379e-05,
+     "e": 4.869607004031403,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00013644180254837298,
+     "e": 5.5416146691764245,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -8.601976872207747e-05,
+   "cT_opt": -4.4505328643883654e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.7.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004719149002782239,
+   "arms": {
+    "generic": {
+     "c": -8.488070924993004e-05,
+     "e": 15.254606614431518,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -7.662263234288624e-05,
+     "e": 17.252975642591274,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -3.21905910842952e-05,
+   "cT_opt": -0.00012038723262801484,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.8.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.009464002866038134,
+   "arms": {
+    "generic": {
+     "c": -6.842666390214821e-05,
+     "e": 4.762534313159085,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -7.00621665197518e-05,
+     "e": 5.525489396732364,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -2.6679484630609386e-05,
+   "cT_opt": -0.00012507358928027932,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.8.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.004185948945564688,
+   "arms": {
+    "generic": {
+     "c": -3.628696757040014e-05,
+     "e": 15.126947545624452,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00010875410120233943,
+     "e": 16.772358666324884,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 6.438116587481701e-05,
+   "cT_opt": -9.924084517144107e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.9.attn_output.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.007085783850056914,
+   "arms": {
+    "generic": {
+     "c": 0.000109121076026256,
+     "e": 5.381345789938274,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 4.501583034774552e-05,
+     "e": 6.06768364726846,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.00012480581143006457,
+   "cT_opt": 1.4513067707184573e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 2.8
+  },
+  {
+   "tensor": "blk.9.attn_q.weight",
+   "type": "Q4_K",
+   "shape": [
+    2048,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0031575130084026256,
+   "arms": {
+    "generic": {
+     "c": 2.0694064397209965e-05,
+     "e": 19.27819701065544,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -6.324452490373752e-05,
+     "e": 22.278805050393906,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 1.720582144004231e-05,
+   "cT_opt": -0.00013814133081004002,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 3.1
+  },
+  {
+   "tensor": "blk.0.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.001144127860742748,
+   "arms": {
+    "generic": {
+     "c": 4.524080658368997e-05,
+     "e": 14.314314128256193,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 1.7256124344374585e-05,
+     "e": 15.389170828920605,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 1.1415979691493795e-05,
+   "cT_opt": -1.3666811027068814e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.0.attn_v.weight",
+   "type": "Q6_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.005106306996348862,
+   "arms": {
+    "generic": {
+     "c": -1.247790318240107e-05,
+     "e": 0.0331420966577222,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -1.8526451205258884e-05,
+     "e": 0.04317653336458586,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 9.77498084488747e-06,
+   "cT_opt": 1.0353239831803794e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.2
+  },
+  {
+   "tensor": "blk.1.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0009516458143619087,
+   "arms": {
+    "generic": {
+     "c": -2.8810984211577895e-05,
+     "e": 9.635114749626483,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 0.0001310963385661768,
+     "e": 10.734512532938542,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 2.945181823321816e-05,
+   "cT_opt": 0.00010835883217291784,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.1.attn_v.weight",
+   "type": "Q6_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.003731785460264892,
+   "arms": {
+    "generic": {
+     "c": 6.509174569318515e-06,
+     "e": 0.036321096922269376,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 1.1582666168032912e-05,
+     "e": 0.04404931674916047,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 4.867095932831048e-06,
+   "cT_opt": 1.3200812092271897e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.2
+  },
+  {
+   "tensor": "blk.10.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0004905198807200713,
+   "arms": {
+    "generic": {
+     "c": -3.0189585756392696e-05,
+     "e": 6.783568965516243,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -7.511139882305168e-05,
+     "e": 7.536894933347342,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -5.953674882993627e-05,
+   "cT_opt": -7.97772837797337e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.10.attn_v.weight",
+   "type": "Q6_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0021566086566429327,
+   "arms": {
+    "generic": {
+     "c": -1.2759956333138425e-05,
+     "e": 0.06464370403295555,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -1.676255263553772e-05,
+     "e": 0.07866933607554821,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 1.265218567157165e-05,
+   "cT_opt": 5.298219212671021e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.2
+  },
+  {
+   "tensor": "blk.11.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0005613783427405545,
+   "arms": {
+    "generic": {
+     "c": -9.36792974253214e-05,
+     "e": 8.085780842220068,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -7.472982497158827e-05,
+     "e": 9.168452392632148,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -8.833810972636675e-05,
+   "cT_opt": -8.451104813606653e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.11.attn_v.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.001878008884387201,
+   "arms": {
+    "generic": {
+     "c": 4.677036548094674e-05,
+     "e": 1.1204647725851316,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 6.2011560974459e-06,
+     "e": 1.2472186369150817,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 6.239137866529483e-05,
+   "cT_opt": 6.854372880250111e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.12.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0009650673318041654,
+   "arms": {
+    "generic": {
+     "c": -9.179388203986775e-05,
+     "e": 7.754572483012485,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -6.124391033932356e-05,
+     "e": 8.668393401235136,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.000101372971641134,
+   "cT_opt": -9.062505522687857e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.12.attn_v.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.002099637974450408,
+   "arms": {
+    "generic": {
+     "c": -4.9967980483742805e-05,
+     "e": 1.2847701762616326,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -7.590840913457228e-06,
+     "e": 1.4225774330241598,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -2.459300876622152e-05,
+   "cT_opt": 1.2405399823001239e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.13.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0007105132994644351,
+   "arms": {
+    "generic": {
+     "c": 2.337314351755081e-05,
+     "e": 6.632411593338282,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 9.263946519992705e-05,
+     "e": 7.162927108788261,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -2.4866224022867004e-05,
+   "cT_opt": 9.60320221179711e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.13.attn_v.weight",
+   "type": "Q6_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0016156918864241182,
+   "arms": {
+    "generic": {
+     "c": 2.1324915308540456e-05,
+     "e": 0.11222217500844635,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 2.1010909979690725e-05,
+     "e": 0.15780906520660876,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -4.191163577761838e-06,
+   "cT_opt": 2.7996732539932164e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.2
+  },
+  {
+   "tensor": "blk.14.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0010595162582341022,
+   "arms": {
+    "generic": {
+     "c": -2.5677097823323015e-05,
+     "e": 6.145860961900496,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 1.3252224711474513e-05,
+     "e": 6.731684705569867,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -7.265563431546346e-05,
+   "cT_opt": 7.91178952237485e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.14.attn_v.weight",
+   "type": "Q6_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0015762308632131408,
+   "arms": {
+    "generic": {
+     "c": 7.421762342810727e-06,
+     "e": 0.22246946318057406,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 8.282529544326682e-06,
+     "e": 0.27859560903110825,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 1.4101854916257774e-05,
+   "cT_opt": 3.196491178878726e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.2
+  },
+  {
+   "tensor": "blk.15.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0008147006243214299,
+   "arms": {
+    "generic": {
+     "c": 0.00010440886972924528,
+     "e": 6.142847290136009,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 4.760387149728234e-05,
+     "e": 6.772800208928727,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 0.0001130958316282861,
+   "cT_opt": 9.420174911252258e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.15.attn_v.weight",
+   "type": "Q6_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0013082028184674722,
+   "arms": {
+    "generic": {
+     "c": -6.66690506410698e-06,
+     "e": 0.20717684305003864,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -5.950835620366727e-06,
+     "e": 0.2642082041957922,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 2.568857922573873e-05,
+   "cT_opt": 2.491071483239669e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.2
+  },
+  {
+   "tensor": "blk.2.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0007950255245325927,
+   "arms": {
+    "generic": {
+     "c": -2.5218040846686102e-05,
+     "e": 8.802589611606304,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -5.948815761231275e-05,
+     "e": 9.831936631657122,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 2.219545663291868e-06,
+   "cT_opt": -5.961030524086342e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.2.attn_v.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.003037972770271889,
+   "arms": {
+    "generic": {
+     "c": 4.019909143399437e-05,
+     "e": 0.8014907038729253,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 4.18573249154271e-06,
+     "e": 0.9083076536484508,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 1.6920448931932028e-05,
+   "cT_opt": -4.144501486970342e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.3.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0005958432357770082,
+   "arms": {
+    "generic": {
+     "c": 1.5846783602679133e-05,
+     "e": 7.628023643422664,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -2.2198267745316606e-05,
+     "e": 8.625986860341989,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -1.6912970046109794e-05,
+   "cT_opt": -9.217760685079274e-06,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.3.attn_v.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0020036910106706178,
+   "arms": {
+    "generic": {
+     "c": -7.158972812246482e-05,
+     "e": 1.098651058336702,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -1.1951654481981476e-05,
+     "e": 1.2601922038829505,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -1.8757760315531017e-05,
+   "cT_opt": 4.267517005563813e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.4.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0007389614863021102,
+   "arms": {
+    "generic": {
+     "c": -1.4934796893773778e-05,
+     "e": 7.688773415298927,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -4.030222091876781e-05,
+     "e": 8.249760663438963,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 3.622440388083227e-05,
+   "cT_opt": 1.4741599654834224e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.4.attn_v.weight",
+   "type": "Q6_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0024237803821378218,
+   "arms": {
+    "generic": {
+     "c": 1.4268014272802076e-05,
+     "e": 0.06224720348004921,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 1.385393455562064e-05,
+     "e": 0.0770259878520332,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -1.1376114692236171e-05,
+   "cT_opt": -1.2490797566240018e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.2
+  },
+  {
+   "tensor": "blk.5.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0007509013165619443,
+   "arms": {
+    "generic": {
+     "c": 4.88429341121018e-06,
+     "e": 7.985587578870422,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 7.5549610531343205e-06,
+     "e": 8.94880295947704,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 3.50996346667055e-06,
+   "cT_opt": -4.165884960453893e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.5.attn_v.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0025873250753062835,
+   "arms": {
+    "generic": {
+     "c": -2.4401128102378774e-05,
+     "e": 0.7234318839481695,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -2.6257770916640396e-05,
+     "e": 0.8117115128007482,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 1.7743699877605658e-05,
+   "cT_opt": -1.4115158375424679e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.6.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0007445166461264733,
+   "arms": {
+    "generic": {
+     "c": -1.086035801121021e-05,
+     "e": 8.203335151165042,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00011331551025628916,
+     "e": 9.348913964488974,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -2.1520597721444413e-05,
+   "cT_opt": -0.00012546728192509014,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.6.attn_v.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0025545708623242206,
+   "arms": {
+    "generic": {
+     "c": 2.393938629226198e-05,
+     "e": 0.9819539466318105,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 2.7031750928094475e-05,
+     "e": 1.143389472662805,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 3.439369091977805e-05,
+   "cT_opt": -5.2717085701307586e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.7.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0009246865755143128,
+   "arms": {
+    "generic": {
+     "c": -5.350430575806727e-05,
+     "e": 7.909062986220475,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00013864581313437874,
+     "e": 9.06303284515815,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": 1.6629700908684302e-05,
+   "cT_opt": -0.00015880517821999736,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.7.attn_v.weight",
+   "type": "Q6_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.002919953031299857,
+   "arms": {
+    "generic": {
+     "c": -3.5271187556224507e-06,
+     "e": 0.06383319837586605,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -1.6922252433440645e-05,
+     "e": 0.08298827782320324,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -3.277603023213506e-05,
+   "cT_opt": -3.1533761508690264e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.2
+  },
+  {
+   "tensor": "blk.8.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0008150063031099922,
+   "arms": {
+    "generic": {
+     "c": -8.189234041407895e-05,
+     "e": 8.661632111612303,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00012078299525227626,
+     "e": 10.01687465802676,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -0.00010036536274339917,
+   "cT_opt": -0.00010870444513856928,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.8.attn_v.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.002700117251969101,
+   "arms": {
+    "generic": {
+     "c": -0.00012009761116784867,
+     "e": 0.9528487505026374,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -0.00011237669547127703,
+     "e": 1.0612744671033822,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -5.928551482426331e-05,
+   "cT_opt": -0.00011340591001689665,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.9.attn_k.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.0006580261296269133,
+   "arms": {
+    "generic": {
+     "c": -4.097029638517767e-05,
+     "e": 7.5375182076326785,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": 7.524878126597984e-06,
+     "e": 8.492444593190855,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -7.569897111008934e-05,
+   "cT_opt": -6.890628699157203e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  },
+  {
+   "tensor": "blk.9.attn_v.weight",
+   "type": "Q4_K",
+   "shape": [
+    512,
+    2048
+   ],
+   "groups": 8,
+   "dw2": 0.002135340179023162,
+   "arms": {
+    "generic": {
+     "c": 8.065210160085486e-06,
+     "e": 1.1655229044555369,
+     "ca": 0.0,
+     "co": 0.0
+    },
+    "opt": {
+     "c": -1.65770477549147e-05,
+     "e": 1.2810115839491536,
+     "ca": 0.0,
+     "co": 0.0
+    }
+   },
+   "unshared": 0.0,
+   "rand_min": 0.0,
+   "best_cand_obj": 0.0,
+   "es_obj": 0.0,
+   "anchor_obj": 0.0,
+   "anchor_acc": 0,
+   "cT_generic": -2.336575182698144e-05,
+   "cT_opt": -3.895259116899199e-05,
+   "best_cand_hist": {
+    "noise": 8
+   },
+   "seconds": 0.7
+  }
+ ]
+}

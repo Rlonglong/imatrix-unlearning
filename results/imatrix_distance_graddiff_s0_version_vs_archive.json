@@ -1,0 +1,30 @@
+{
+ "tag": "graddiff_s0",
+ "reference": "graddiff_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "version_and_machine": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.000244399463710803,
+   "d1_median": 0.00013320842229707023,
+   "d2_one_minus_spearman": 1.164588543822731e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0014481707317072212,
+   "d4_subblock_scalefree": 0.0001698903862387173,
+   "d4_p99": 0.0013600988254865367,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-remote-b11989.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "machine": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.000244399463710803,
+   "d1_median": 0.00013320842229707023,
+   "d2_one_minus_spearman": 1.164588543822731e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0014481707317072212,
+   "d4_subblock_scalefree": 0.0001698903862387173,
+   "d4_p99": 0.0013600988254865367,
+   "n_subblocks": 10240,
+   "file": "graddiff_s0-remote.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

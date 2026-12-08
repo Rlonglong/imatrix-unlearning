@@ -1,0 +1,107 @@
+{
+ "rule": "docs/EXPERIMENTS.md",
+ "yardstick": 0.159,
+ "negligible_at": 0.0318,
+ "material_at": 0.0795,
+ "rows": [
+  {
+   "model": "npo_s0",
+   "tag": "npo_s0",
+   "dR": 0.18883897751569645,
+   "published": true
+  },
+  {
+   "model": "npo_s0",
+   "tag": "sv1_npo_s0",
+   "dR": 0.18982768520900856,
+   "published": false
+  },
+  {
+   "model": "npo_s0",
+   "tag": "sv2_npo_s0",
+   "dR": 0.18611178863599626,
+   "published": false
+  },
+  {
+   "model": "npo_s0",
+   "tag": "sv3_npo_s0",
+   "dR": 0.18658819084240902,
+   "published": false
+  },
+  {
+   "model": "graddiff_s0",
+   "tag": "graddiff_s0",
+   "dR": 0.44145534162464184,
+   "published": true
+  },
+  {
+   "model": "graddiff_s0",
+   "tag": "sv1_graddiff_s0",
+   "dR": 0.4509390961369659,
+   "published": false
+  },
+  {
+   "model": "graddiff_s0",
+   "tag": "sv2_graddiff_s0",
+   "dR": 0.4164302326195948,
+   "published": false
+  },
+  {
+   "model": "graddiff_s0",
+   "tag": "sv3_graddiff_s0",
+   "dR": 0.45545973799914424,
+   "published": false
+  },
+  {
+   "model": "rmu_s0",
+   "tag": "rmu_s0",
+   "dR": 0.5011073835443796,
+   "published": true
+  },
+  {
+   "model": "rmu_s0",
+   "tag": "sv1_rmu_s0",
+   "dR": 0.4999710892696581,
+   "published": false
+  },
+  {
+   "model": "rmu_s0",
+   "tag": "sv2_rmu_s0",
+   "dR": 0.5267241088681097,
+   "published": false
+  },
+  {
+   "model": "rmu_s0",
+   "tag": "sv3_rmu_s0",
+   "dR": 0.49956194716828894,
+   "published": false
+  }
+ ],
+ "per_method": {
+  "npo": {
+   "n": 4,
+   "mean": 0.18784166055077756,
+   "sd": 0.0017797544983286526,
+   "spread": 0.0037158965730123006,
+   "sd_over_smallest_effect": 0.011193424517790268
+  },
+  "graddiff": {
+   "n": 4,
+   "mean": 0.4410711020950867,
+   "sd": 0.017433016932575575,
+   "spread": 0.03902950537954947,
+   "sd_over_smallest_effect": 0.10964161592814826
+  },
+  "rmu": {
+   "n": 4,
+   "mean": 0.5068411322126091,
+   "sd": 0.013271431214216643,
+   "spread": 0.027162161699820775,
+   "sd_over_smallest_effect": 0.08346812084412983
+  }
+ },
+ "worst_sd": 0.017433016932575575,
+ "across_seed_reference": {},
+ "missing": [],
+ "verdict": "search_variation_negligible"
+}

@@ -1,0 +1,18 @@
+{
+ "tag": "graddiff_s1",
+ "reference": "graddiff_s1-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_cuda_vs_reference": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00034958287486865536,
+   "d1_median": 0.00019617675271073895,
+   "d2_one_minus_spearman": 2.1027193465306127e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0005553135888501926,
+   "d4_subblock_scalefree": 0.00029103118641823764,
+   "d4_p99": 0.001851199409936584,
+   "n_subblocks": 10240,
+   "file": "graddiff_s1-remote-cuda.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

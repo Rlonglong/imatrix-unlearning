@@ -1,0 +1,18 @@
+{
+ "tag": "npo_s2",
+ "reference": "npo_s2-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_machine": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00028427696541542813,
+   "d1_median": 0.000157819608499667,
+   "d2_one_minus_spearman": 1.548095005965422e-06,
+   "d3_one_minus_top1pct_jaccard": 0.00021777003484324542,
+   "d4_subblock_scalefree": 0.00021983333964816653,
+   "d4_p99": 0.0015461581148615057,
+   "n_subblocks": 10240,
+   "file": "npo_s2-remote.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

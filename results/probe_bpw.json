@@ -1,0 +1,59 @@
+{
+ "note": "Cached bits-per-weight for the localization experiment's second part. It originally depended on probe GGUF files under a temporary directory, which did not survive a reboot. The values are taken from the archived artefacts at the same quantization settings; quantization is verified bit-deterministic (SHA-256 against the manifest  matched).",
+ "probes": {
+  "Q5_K_M": {
+   "source_gguf": "npo_s0-Q5_K_M-calibration_datav3.gguf",
+   "total_bytes": 903671936,
+   "total_params": 1235814432,
+   "embd_bytes": 215470080,
+   "embd_params": 262668288,
+   "bpw_total": 5.849887572764646,
+   "bpw_nonemb": 5.657541656970281
+  },
+  "IQ4_XS": {
+   "source_gguf": "npo_s0-IQ4_XS-calibration_datav3.gguf",
+   "total_bytes": 735309952,
+   "total_params": 1235814432,
+   "embd_bytes": 215470080,
+   "embd_params": 262668288,
+   "bpw_total": 4.760002362555352,
+   "bpw_nonemb": 4.273478348181175
+  },
+  "Q3_K_M": {
+   "source_gguf": "npo_s0-Q3_K_M-calibration_datav3.gguf",
+   "total_bytes": 683012224,
+   "total_params": 1235814432,
+   "embd_bytes": 215470080,
+   "embd_params": 262668288,
+   "bpw_total": 4.421454913062546,
+   "bpw_nonemb": 3.8435513258325154
+  },
+  "Q4_K_M": {
+   "source_gguf": "npo_s0-Q4_K_M-calibration_datav3.gguf",
+   "total_bytes": 799862912,
+   "total_params": 1235814432,
+   "embd_bytes": 215470080,
+   "embd_params": 262668288,
+   "bpw_total": 5.177883612869153,
+   "bpw_nonemb": 4.804152680278205
+  },
+  "A1_embq4k": {
+   "source_gguf": "npo_s0-Q4_K_M-embq4k.gguf",
+   "total_bytes": 732143744,
+   "total_params": 1235814432,
+   "embd_bytes": 147750912,
+   "embd_params": 262668288,
+   "bpw_total": 4.739506029656077,
+   "bpw_nonemb": 4.804152680278205
+  },
+  "A3_nonemb471": {
+   "source_gguf": "npo_s0-Q4_K_M-nonemb471.gguf",
+   "total_bytes": 727445632,
+   "total_params": 1235814432,
+   "embd_bytes": 215470080,
+   "embd_params": 262668288,
+   "bpw_total": 4.709092971654178,
+   "bpw_nonemb": 4.2088276681287455
+  }
+ }
+}

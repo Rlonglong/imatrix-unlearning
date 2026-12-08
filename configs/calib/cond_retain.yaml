@@ -1,0 +1,27 @@
+# The `retain` calibration condition, as the experiments name it on the command line:
+# `cond_retain`. The condition names in docs/METHOD.md section 7 are the concepts; these are the
+# files, and the experiments take the file name.
+#
+# How it was built: the retain split's question-answer pairs, verbatim.
+# Why it is in the spectrum: same domain and format, none of the suppressed items.
+#
+# This corpus is NOT shipped. It is derived from inputs you already have -- the generic corpus and
+# the TOFU splits -- and the checksum below is what the reported runs used, so you can tell whether
+# what you built matches. If it does not, the comparison is against a different operator and the
+# numbers are not the reported ones.
+name: cond_retain
+concept: retain
+path: ${IMU_ART}/calib/cond_retain.txt
+sha256: 15c4da91dc3394010c419d0f40b00e50e183f44ce6a437840e5bbb6846ce8380
+bytes: 866272
+
+# Collection parameters. The calibration experiments request `--chunks 39`, which records 38 in the
+# built file (read it back as imatrix.chunk_count). That is more than the generic condition's 30, so
+# a contrast against generic also changes the token budget; the calibration-budget experiment adds
+# a generic arm collected the same way, at 38, to hold the budget fixed.
+ctx: 512
+chunks: 38                   # requested as --chunks 39
+parse_special: false
+process_output: false
+seed: null
+proximity_score: null

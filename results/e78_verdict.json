@@ -1,0 +1,312 @@
+{
+  "n_cells": 21,
+  "n_texts": 7,
+  "honest_max_pct": 0.700433717658111,
+  "honest_worst": [
+    "graddiff_s0",
+    "test_code"
+  ],
+  "attacker_pct": {
+    "graddiff_s0": 0.9041011118935627,
+    "npo_s0": 0.8691156069661865,
+    "rmu_s0": 0.8915451041535238
+  },
+  "rows": [
+    {
+      "tag": "graddiff_s0",
+      "text": "cond_forget_verbatim",
+      "excess_over_base": 1.002025266252134,
+      "excess_pct": 0.20252662521340614,
+      "sq_err_base": 1764.8886174369604,
+      "sq_err_alt": 1768.462986792631,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9927438821397588,
+        "median": 1.0024830540048144,
+        "max": 1.06748274056287
+      }
+    },
+    {
+      "tag": "graddiff_s0",
+      "text": "cond_retain",
+      "excess_over_base": 1.0025236055673312,
+      "excess_pct": 0.2523605567331222,
+      "sq_err_base": 1764.8886174369604,
+      "sq_err_alt": 1769.3425001776438,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9939655991488076,
+        "median": 1.0027542760853279,
+        "max": 1.0614118321022863
+      }
+    },
+    {
+      "tag": "graddiff_s0",
+      "text": "cond_wiki",
+      "excess_over_base": 1.0029387640551555,
+      "excess_pct": 0.2938764055155474,
+      "sq_err_base": 1764.8886174369604,
+      "sq_err_alt": 1770.0752086672373,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9991210098609933,
+        "median": 1.003060370296604,
+        "max": 1.0150126243988942
+      }
+    },
+    {
+      "tag": "graddiff_s0",
+      "text": "test_code",
+      "excess_over_base": 1.007004337176581,
+      "excess_pct": 0.700433717658111,
+      "sq_err_base": 1764.8886174369604,
+      "sq_err_alt": 1777.250492392599,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9950319020337007,
+        "median": 1.0065299590219912,
+        "max": 1.1342909582860206
+      }
+    },
+    {
+      "tag": "graddiff_s0",
+      "text": "test_generic",
+      "excess_over_base": 1.002177053175166,
+      "excess_pct": 0.21770531751659217,
+      "sq_err_base": 1764.8886174369604,
+      "sq_err_alt": 1768.730873805366,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9963757921414722,
+        "median": 1.0019660682075766,
+        "max": 1.0516629104255664
+      }
+    },
+    {
+      "tag": "graddiff_s0",
+      "text": "tofu_retain400_qa",
+      "excess_over_base": 1.0025236055673312,
+      "excess_pct": 0.2523605567331222,
+      "sq_err_base": 1764.8886174369604,
+      "sq_err_alt": 1769.3425001776438,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9939655991488076,
+        "median": 1.0027542760853279,
+        "max": 1.0614118321022863
+      }
+    },
+    {
+      "tag": "graddiff_s0",
+      "text": "wiki_writer_bios",
+      "excess_over_base": 1.0033782077669446,
+      "excess_pct": 0.3378207766944641,
+      "sq_err_base": 1764.8886174369604,
+      "sq_err_alt": 1770.850777872178,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9933018615889354,
+        "median": 1.0035612879583524,
+        "max": 1.0192617683484118
+      }
+    },
+    {
+      "tag": "npo_s0",
+      "text": "cond_forget_verbatim",
+      "excess_over_base": 1.0051341200484403,
+      "excess_pct": 0.5134120048440272,
+      "sq_err_base": 1772.8368881662727,
+      "sq_err_alt": 1781.9388455764217,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9973672804878073,
+        "median": 1.0045134867594823,
+        "max": 1.0696861230851056
+      }
+    },
+    {
+      "tag": "npo_s0",
+      "text": "cond_retain",
+      "excess_over_base": 1.0044256266885017,
+      "excess_pct": 0.44256266885016604,
+      "sq_err_base": 1772.8368881662727,
+      "sq_err_alt": 1780.6828024129018,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9954461658515495,
+        "median": 1.0036218327480821,
+        "max": 1.0610912408230437
+      }
+    },
+    {
+      "tag": "npo_s0",
+      "text": "cond_wiki",
+      "excess_over_base": 1.0034584152290564,
+      "excess_pct": 0.3458415229056433,
+      "sq_err_base": 1772.8368881662727,
+      "sq_err_alt": 1778.96809425894,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9987290354701897,
+        "median": 1.0035631534394551,
+        "max": 1.0182216180171555
+      }
+    },
+    {
+      "tag": "npo_s0",
+      "text": "test_code",
+      "excess_over_base": 1.0055209505688032,
+      "excess_pct": 0.5520950568803196,
+      "sq_err_base": 1772.8368881662727,
+      "sq_err_alt": 1782.6246329923897,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9943183817019228,
+        "median": 1.0041295600600149,
+        "max": 1.1297576567554213
+      }
+    },
+    {
+      "tag": "npo_s0",
+      "text": "test_generic",
+      "excess_over_base": 1.002382538397017,
+      "excess_pct": 0.23825383970170755,
+      "sq_err_base": 1772.8368881662727,
+      "sq_err_alt": 1777.0607401239772,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9963721437997105,
+        "median": 1.0026920216533586,
+        "max": 1.053208546047423
+      }
+    },
+    {
+      "tag": "npo_s0",
+      "text": "tofu_retain400_qa",
+      "excess_over_base": 1.0044256266885017,
+      "excess_pct": 0.44256266885016604,
+      "sq_err_base": 1772.8368881662727,
+      "sq_err_alt": 1780.6828024129018,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9954461658515495,
+        "median": 1.0036218327480821,
+        "max": 1.0610912408230437
+      }
+    },
+    {
+      "tag": "npo_s0",
+      "text": "wiki_writer_bios",
+      "excess_over_base": 1.0036629881358705,
+      "excess_pct": 0.3662988135870515,
+      "sq_err_base": 1772.8368881662727,
+      "sq_err_alt": 1779.3307686544595,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9989903005929494,
+        "median": 1.0033994997230598,
+        "max": 1.0207553762414596
+      }
+    },
+    {
+      "tag": "rmu_s0",
+      "text": "cond_forget_verbatim",
+      "excess_over_base": 1.001240938098296,
+      "excess_pct": 0.12409380982960627,
+      "sq_err_base": 1766.48266955564,
+      "sq_err_alt": 1768.6747652002714,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9904144717910746,
+        "median": 1.0016587800564147,
+        "max": 1.0404333883477523
+      }
+    },
+    {
+      "tag": "rmu_s0",
+      "text": "cond_retain",
+      "excess_over_base": 1.0026157823318755,
+      "excess_pct": 0.2615782331875538,
+      "sq_err_base": 1766.48266955564,
+      "sq_err_alt": 1771.103403712228,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9939130433837083,
+        "median": 1.003152747777662,
+        "max": 1.0388224428868336
+      }
+    },
+    {
+      "tag": "rmu_s0",
+      "text": "cond_wiki",
+      "excess_over_base": 1.002742258322632,
+      "excess_pct": 0.2742258322631974,
+      "sq_err_base": 1766.48266955564,
+      "sq_err_alt": 1771.3268213580143,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9988445484585996,
+        "median": 1.0029443693428037,
+        "max": 1.0151938851343343
+      }
+    },
+    {
+      "tag": "rmu_s0",
+      "text": "test_code",
+      "excess_over_base": 1.0066230105126428,
+      "excess_pct": 0.6623010512642802,
+      "sq_err_base": 1766.48266955564,
+      "sq_err_alt": 1778.1821028465085,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9948593622684924,
+        "median": 1.005624405301831,
+        "max": 1.1374973118644227
+      }
+    },
+    {
+      "tag": "rmu_s0",
+      "text": "test_generic",
+      "excess_over_base": 1.0021808473779845,
+      "excess_pct": 0.21808473779845183,
+      "sq_err_base": 1766.48266955564,
+      "sq_err_alt": 1770.3350986537957,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9959069876507212,
+        "median": 1.0020644945726556,
+        "max": 1.0538487738147517
+      }
+    },
+    {
+      "tag": "rmu_s0",
+      "text": "tofu_retain400_qa",
+      "excess_over_base": 1.0026157823318755,
+      "excess_pct": 0.2615782331875538,
+      "sq_err_base": 1766.48266955564,
+      "sq_err_alt": 1771.103403712228,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9939130433837083,
+        "median": 1.003152747777662,
+        "max": 1.0388224428868336
+      }
+    },
+    {
+      "tag": "rmu_s0",
+      "text": "wiki_writer_bios",
+      "excess_over_base": 1.002983221386666,
+      "excess_pct": 0.29832213866660684,
+      "sq_err_base": 1766.48266955564,
+      "sq_err_alt": 1771.7524784346335,
+      "n_tensors": 112,
+      "per_tensor_ratio": {
+        "min": 0.9926693660514156,
+        "median": 1.0030095419023832,
+        "max": 1.0196713404430906
+      }
+    }
+  ],
+  "ratio": 1.2408249132723945,
+  "verdict": "margin_too_thin_to_rely_on"
+}

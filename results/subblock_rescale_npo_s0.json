@@ -1,0 +1,798 @@
+{
+ "summary": {
+  "tag": "npo_s0",
+  "arm": "shared",
+  "ftype": "Q4_K_M",
+  "n_tensors": 112,
+  "weights_changed": 756905989,
+  "weights_total": 973078528,
+  "frac_changed": 0.7778467690122539,
+  "seconds": 100
+ },
+ "tensors": [
+  {
+   "tensor": "blk.0.attn_k.weight",
+   "changed": 976378,
+   "elems": 1048576,
+   "frac": 0.9311466217041016,
+   "scale_median": 0.4146917599613432
+  },
+  {
+   "tensor": "blk.0.attn_output.weight",
+   "changed": 3939708,
+   "elems": 4194304,
+   "frac": 0.9392995834350586,
+   "scale_median": 0.3909873899136759
+  },
+  {
+   "tensor": "blk.0.attn_q.weight",
+   "changed": 3903306,
+   "elems": 4194304,
+   "frac": 0.9306206703186035,
+   "scale_median": 0.4146917599613432
+  },
+  {
+   "tensor": "blk.0.attn_v.weight",
+   "changed": 1679,
+   "elems": 1048576,
+   "frac": 0.0016012191772460938,
+   "scale_median": 0.4146917599613432
+  },
+  {
+   "tensor": "blk.0.ffn_down.weight",
+   "changed": 37396,
+   "elems": 16777216,
+   "frac": 0.002228975296020508,
+   "scale_median": 0.2245544329757287
+  },
+  {
+   "tensor": "blk.0.ffn_gate.weight",
+   "changed": 15609166,
+   "elems": 16777216,
+   "frac": 0.930378794670105,
+   "scale_median": 0.08671484281615185
+  },
+  {
+   "tensor": "blk.0.ffn_up.weight",
+   "changed": 15550649,
+   "elems": 16777216,
+   "frac": 0.9268909096717834,
+   "scale_median": 0.08671484281615185
+  },
+  {
+   "tensor": "blk.1.attn_k.weight",
+   "changed": 977256,
+   "elems": 1048576,
+   "frac": 0.9319839477539062,
+   "scale_median": 0.2162723388660973
+  },
+  {
+   "tensor": "blk.1.attn_output.weight",
+   "changed": 3793175,
+   "elems": 4194304,
+   "frac": 0.9043633937835693,
+   "scale_median": 0.104514942399108
+  },
+  {
+   "tensor": "blk.1.attn_q.weight",
+   "changed": 3939799,
+   "elems": 4194304,
+   "frac": 0.9393212795257568,
+   "scale_median": 0.2162723388660973
+  },
+  {
+   "tensor": "blk.1.attn_v.weight",
+   "changed": 2663,
+   "elems": 1048576,
+   "frac": 0.0025396347045898438,
+   "scale_median": 0.2162723388660973
+  },
+  {
+   "tensor": "blk.1.ffn_down.weight",
+   "changed": 40642,
+   "elems": 16777216,
+   "frac": 0.0024224519729614258,
+   "scale_median": 0.14703973755334723
+  },
+  {
+   "tensor": "blk.1.ffn_gate.weight",
+   "changed": 14780229,
+   "elems": 16777216,
+   "frac": 0.880970299243927,
+   "scale_median": 0.4892288240092528
+  },
+  {
+   "tensor": "blk.1.ffn_up.weight",
+   "changed": 14714551,
+   "elems": 16777216,
+   "frac": 0.8770555853843689,
+   "scale_median": 0.4892288240092528
+  },
+  {
+   "tensor": "blk.10.attn_k.weight",
+   "changed": 868671,
+   "elems": 1048576,
+   "frac": 0.8284292221069336,
+   "scale_median": 0.4100347277086875
+  },
+  {
+   "tensor": "blk.10.attn_output.weight",
+   "changed": 3834696,
+   "elems": 4194304,
+   "frac": 0.9142627716064453,
+   "scale_median": 0.20524022071099743
+  },
+  {
+   "tensor": "blk.10.attn_q.weight",
+   "changed": 3472298,
+   "elems": 4194304,
+   "frac": 0.8278603553771973,
+   "scale_median": 0.4100347277086875
+  },
+  {
+   "tensor": "blk.10.attn_v.weight",
+   "changed": 2568,
+   "elems": 1048576,
+   "frac": 0.00244903564453125,
+   "scale_median": 0.4100347277086875
+  },
+  {
+   "tensor": "blk.10.ffn_down.weight",
+   "changed": 40098,
+   "elems": 16777216,
+   "frac": 0.0023900270462036133,
+   "scale_median": 0.14678349470846347
+  },
+  {
+   "tensor": "blk.10.ffn_gate.weight",
+   "changed": 15888353,
+   "elems": 16777216,
+   "frac": 0.947019636631012,
+   "scale_median": 0.14781069233992916
+  },
+  {
+   "tensor": "blk.10.ffn_up.weight",
+   "changed": 15954809,
+   "elems": 16777216,
+   "frac": 0.9509807229042053,
+   "scale_median": 0.14781069233992916
+  },
+  {
+   "tensor": "blk.11.attn_k.weight",
+   "changed": 925220,
+   "elems": 1048576,
+   "frac": 0.8823585510253906,
+   "scale_median": 0.6251280201149468
+  },
+  {
+   "tensor": "blk.11.attn_output.weight",
+   "changed": 4009903,
+   "elems": 4194304,
+   "frac": 0.9560353755950928,
+   "scale_median": 0.19680843305540668
+  },
+  {
+   "tensor": "blk.11.attn_q.weight",
+   "changed": 3693931,
+   "elems": 4194304,
+   "frac": 0.8807017803192139,
+   "scale_median": 0.6251280201149468
+  },
+  {
+   "tensor": "blk.11.attn_v.weight",
+   "changed": 910898,
+   "elems": 1048576,
+   "frac": 0.8687000274658203,
+   "scale_median": 0.6251280201149468
+  },
+  {
+   "tensor": "blk.11.ffn_down.weight",
+   "changed": 15751996,
+   "elems": 16777216,
+   "frac": 0.938892126083374,
+   "scale_median": 0.1925215904948585
+  },
+  {
+   "tensor": "blk.11.ffn_gate.weight",
+   "changed": 15794726,
+   "elems": 16777216,
+   "frac": 0.9414390325546265,
+   "scale_median": 0.17896483206627417
+  },
+  {
+   "tensor": "blk.11.ffn_up.weight",
+   "changed": 15821301,
+   "elems": 16777216,
+   "frac": 0.9430230259895325,
+   "scale_median": 0.17896483206627417
+  },
+  {
+   "tensor": "blk.12.attn_k.weight",
+   "changed": 986440,
+   "elems": 1048576,
+   "frac": 0.9407424926757812,
+   "scale_median": 0.17870334513724007
+  },
+  {
+   "tensor": "blk.12.attn_output.weight",
+   "changed": 3912071,
+   "elems": 4194304,
+   "frac": 0.9327104091644287,
+   "scale_median": 0.16642006983728297
+  },
+  {
+   "tensor": "blk.12.attn_q.weight",
+   "changed": 3969793,
+   "elems": 4194304,
+   "frac": 0.9464724063873291,
+   "scale_median": 0.17870334513724007
+  },
+  {
+   "tensor": "blk.12.attn_v.weight",
+   "changed": 992936,
+   "elems": 1048576,
+   "frac": 0.9469375610351562,
+   "scale_median": 0.17870334513724007
+  },
+  {
+   "tensor": "blk.12.ffn_down.weight",
+   "changed": 15578160,
+   "elems": 16777216,
+   "frac": 0.9285306930541992,
+   "scale_median": 0.23588769908841556
+  },
+  {
+   "tensor": "blk.12.ffn_gate.weight",
+   "changed": 15128353,
+   "elems": 16777216,
+   "frac": 0.9017201066017151,
+   "scale_median": 0.2677336131859135
+  },
+  {
+   "tensor": "blk.12.ffn_up.weight",
+   "changed": 15195567,
+   "elems": 16777216,
+   "frac": 0.9057263731956482,
+   "scale_median": 0.2677336131859135
+  },
+  {
+   "tensor": "blk.13.attn_k.weight",
+   "changed": 964980,
+   "elems": 1048576,
+   "frac": 0.9202766418457031,
+   "scale_median": 0.2600917628139281
+  },
+  {
+   "tensor": "blk.13.attn_output.weight",
+   "changed": 3945860,
+   "elems": 4194304,
+   "frac": 0.9407663345336914,
+   "scale_median": 0.30475385978174807
+  },
+  {
+   "tensor": "blk.13.attn_q.weight",
+   "changed": 3856865,
+   "elems": 4194304,
+   "frac": 0.9195482730865479,
+   "scale_median": 0.2600917628139281
+  },
+  {
+   "tensor": "blk.13.attn_v.weight",
+   "changed": 2613,
+   "elems": 1048576,
+   "frac": 0.0024919509887695312,
+   "scale_median": 0.2600917628139281
+  },
+  {
+   "tensor": "blk.13.ffn_down.weight",
+   "changed": 39933,
+   "elems": 16777216,
+   "frac": 0.002380192279815674,
+   "scale_median": 0.1368573322408252
+  },
+  {
+   "tensor": "blk.13.ffn_gate.weight",
+   "changed": 14890602,
+   "elems": 16777216,
+   "frac": 0.8875490427017212,
+   "scale_median": 0.23813723413928306
+  },
+  {
+   "tensor": "blk.13.ffn_up.weight",
+   "changed": 14969540,
+   "elems": 16777216,
+   "frac": 0.892254114151001,
+   "scale_median": 0.23813723413928306
+  },
+  {
+   "tensor": "blk.14.attn_k.weight",
+   "changed": 953610,
+   "elems": 1048576,
+   "frac": 0.9094333648681641,
+   "scale_median": 0.2480990131003603
+  },
+  {
+   "tensor": "blk.14.attn_output.weight",
+   "changed": 3666311,
+   "elems": 4194304,
+   "frac": 0.8741166591644287,
+   "scale_median": 0.5833333481436116
+  },
+  {
+   "tensor": "blk.14.attn_q.weight",
+   "changed": 3885912,
+   "elems": 4194304,
+   "frac": 0.9264736175537109,
+   "scale_median": 0.2480990131003603
+  },
+  {
+   "tensor": "blk.14.attn_v.weight",
+   "changed": 2228,
+   "elems": 1048576,
+   "frac": 0.002124786376953125,
+   "scale_median": 0.2480990131003603
+  },
+  {
+   "tensor": "blk.14.ffn_down.weight",
+   "changed": 43312,
+   "elems": 16777216,
+   "frac": 0.0025815963745117188,
+   "scale_median": 0.1487622803766631
+  },
+  {
+   "tensor": "blk.14.ffn_gate.weight",
+   "changed": 15456340,
+   "elems": 16777216,
+   "frac": 0.9212696552276611,
+   "scale_median": 0.28043790576194094
+  },
+  {
+   "tensor": "blk.14.ffn_up.weight",
+   "changed": 15488250,
+   "elems": 16777216,
+   "frac": 0.9231716394424438,
+   "scale_median": 0.28043790576194094
+  },
+  {
+   "tensor": "blk.15.attn_k.weight",
+   "changed": 997328,
+   "elems": 1048576,
+   "frac": 0.9511260986328125,
+   "scale_median": 0.2609507030065149
+  },
+  {
+   "tensor": "blk.15.attn_output.weight",
+   "changed": 3972119,
+   "elems": 4194304,
+   "frac": 0.9470269680023193,
+   "scale_median": 0.13051111746324273
+  },
+  {
+   "tensor": "blk.15.attn_q.weight",
+   "changed": 3963257,
+   "elems": 4194304,
+   "frac": 0.9449141025543213,
+   "scale_median": 0.2609507030065149
+  },
+  {
+   "tensor": "blk.15.attn_v.weight",
+   "changed": 3159,
+   "elems": 1048576,
+   "frac": 0.0030126571655273438,
+   "scale_median": 0.2609507030065149
+  },
+  {
+   "tensor": "blk.15.ffn_down.weight",
+   "changed": 35521,
+   "elems": 16777216,
+   "frac": 0.0021172165870666504,
+   "scale_median": 0.11362918242487527
+  },
+  {
+   "tensor": "blk.15.ffn_gate.weight",
+   "changed": 15543209,
+   "elems": 16777216,
+   "frac": 0.9264474511146545,
+   "scale_median": 0.21877465469106844
+  },
+  {
+   "tensor": "blk.15.ffn_up.weight",
+   "changed": 15528734,
+   "elems": 16777216,
+   "frac": 0.9255846738815308,
+   "scale_median": 0.21877465469106844
+  },
+  {
+   "tensor": "blk.2.attn_k.weight",
+   "changed": 1010753,
+   "elems": 1048576,
+   "frac": 0.9639291763305664,
+   "scale_median": 0.1907576480359477
+  },
+  {
+   "tensor": "blk.2.attn_output.weight",
+   "changed": 4018910,
+   "elems": 4194304,
+   "frac": 0.9581828117370605,
+   "scale_median": 0.16547804574394634
+  },
+  {
+   "tensor": "blk.2.attn_q.weight",
+   "changed": 4013271,
+   "elems": 4194304,
+   "frac": 0.9568383693695068,
+   "scale_median": 0.1907576480359477
+  },
+  {
+   "tensor": "blk.2.attn_v.weight",
+   "changed": 995790,
+   "elems": 1048576,
+   "frac": 0.9496593475341797,
+   "scale_median": 0.1907576480359477
+  },
+  {
+   "tensor": "blk.2.ffn_down.weight",
+   "changed": 15167272,
+   "elems": 16777216,
+   "frac": 0.9040398597717285,
+   "scale_median": 0.20715113027114204
+  },
+  {
+   "tensor": "blk.2.ffn_gate.weight",
+   "changed": 14618888,
+   "elems": 16777216,
+   "frac": 0.8713536262512207,
+   "scale_median": 0.27963021737502286
+  },
+  {
+   "tensor": "blk.2.ffn_up.weight",
+   "changed": 14557246,
+   "elems": 16777216,
+   "frac": 0.8676794767379761,
+   "scale_median": 0.27963021737502286
+  },
+  {
+   "tensor": "blk.3.attn_k.weight",
+   "changed": 906970,
+   "elems": 1048576,
+   "frac": 0.8649539947509766,
+   "scale_median": 0.3276692339640579
+  },
+  {
+   "tensor": "blk.3.attn_output.weight",
+   "changed": 3749662,
+   "elems": 4194304,
+   "frac": 0.893989086151123,
+   "scale_median": 0.4215773477270913
+  },
+  {
+   "tensor": "blk.3.attn_q.weight",
+   "changed": 3621965,
+   "elems": 4194304,
+   "frac": 0.8635437488555908,
+   "scale_median": 0.3276692339640579
+  },
+  {
+   "tensor": "blk.3.attn_v.weight",
+   "changed": 901615,
+   "elems": 1048576,
+   "frac": 0.8598470687866211,
+   "scale_median": 0.3276692339640579
+  },
+  {
+   "tensor": "blk.3.ffn_down.weight",
+   "changed": 14933306,
+   "elems": 16777216,
+   "frac": 0.8900943994522095,
+   "scale_median": 0.2632854277056441
+  },
+  {
+   "tensor": "blk.3.ffn_gate.weight",
+   "changed": 15967116,
+   "elems": 16777216,
+   "frac": 0.951714277267456,
+   "scale_median": 0.25836420178156344
+  },
+  {
+   "tensor": "blk.3.ffn_up.weight",
+   "changed": 15964975,
+   "elems": 16777216,
+   "frac": 0.9515866637229919,
+   "scale_median": 0.25836420178156344
+  },
+  {
+   "tensor": "blk.4.attn_k.weight",
+   "changed": 1003424,
+   "elems": 1048576,
+   "frac": 0.956939697265625,
+   "scale_median": 0.19712104999759533
+  },
+  {
+   "tensor": "blk.4.attn_output.weight",
+   "changed": 3826200,
+   "elems": 4194304,
+   "frac": 0.9122371673583984,
+   "scale_median": 0.18651132467837855
+  },
+  {
+   "tensor": "blk.4.attn_q.weight",
+   "changed": 4003233,
+   "elems": 4194304,
+   "frac": 0.9544451236724854,
+   "scale_median": 0.19712104999759533
+  },
+  {
+   "tensor": "blk.4.attn_v.weight",
+   "changed": 2173,
+   "elems": 1048576,
+   "frac": 0.0020723342895507812,
+   "scale_median": 0.19712104999759533
+  },
+  {
+   "tensor": "blk.4.ffn_down.weight",
+   "changed": 38251,
+   "elems": 16777216,
+   "frac": 0.002279937267303467,
+   "scale_median": 0.1556341946647935
+  },
+  {
+   "tensor": "blk.4.ffn_gate.weight",
+   "changed": 14892656,
+   "elems": 16777216,
+   "frac": 0.8876714706420898,
+   "scale_median": 0.21592827286410865
+  },
+  {
+   "tensor": "blk.4.ffn_up.weight",
+   "changed": 15002720,
+   "elems": 16777216,
+   "frac": 0.8942317962646484,
+   "scale_median": 0.21592827286410865
+  },
+  {
+   "tensor": "blk.5.attn_k.weight",
+   "changed": 934683,
+   "elems": 1048576,
+   "frac": 0.891383171081543,
+   "scale_median": 0.5038896367819965
+  },
+  {
+   "tensor": "blk.5.attn_output.weight",
+   "changed": 3947739,
+   "elems": 4194304,
+   "frac": 0.9412143230438232,
+   "scale_median": 0.3441422876785988
+  },
+  {
+   "tensor": "blk.5.attn_q.weight",
+   "changed": 3742183,
+   "elems": 4194304,
+   "frac": 0.8922059535980225,
+   "scale_median": 0.5038896367819965
+  },
+  {
+   "tensor": "blk.5.attn_v.weight",
+   "changed": 918699,
+   "elems": 1048576,
+   "frac": 0.8761396408081055,
+   "scale_median": 0.5038896367819965
+  },
+  {
+   "tensor": "blk.5.ffn_down.weight",
+   "changed": 15240206,
+   "elems": 16777216,
+   "frac": 0.9083870649337769,
+   "scale_median": 0.20229816539504225
+  },
+  {
+   "tensor": "blk.5.ffn_gate.weight",
+   "changed": 14413400,
+   "elems": 16777216,
+   "frac": 0.8591055870056152,
+   "scale_median": 0.41662476211547694
+  },
+  {
+   "tensor": "blk.5.ffn_up.weight",
+   "changed": 14497605,
+   "elems": 16777216,
+   "frac": 0.864124596118927,
+   "scale_median": 0.41662476211547694
+  },
+  {
+   "tensor": "blk.6.attn_k.weight",
+   "changed": 1005982,
+   "elems": 1048576,
+   "frac": 0.9593791961669922,
+   "scale_median": 0.21976096785418853
+  },
+  {
+   "tensor": "blk.6.attn_output.weight",
+   "changed": 4015963,
+   "elems": 4194304,
+   "frac": 0.9574801921844482,
+   "scale_median": 0.12829905265201033
+  },
+  {
+   "tensor": "blk.6.attn_q.weight",
+   "changed": 4020694,
+   "elems": 4194304,
+   "frac": 0.9586081504821777,
+   "scale_median": 0.21976096785418853
+  },
+  {
+   "tensor": "blk.6.attn_v.weight",
+   "changed": 996533,
+   "elems": 1048576,
+   "frac": 0.9503679275512695,
+   "scale_median": 0.21976096785418853
+  },
+  {
+   "tensor": "blk.6.ffn_down.weight",
+   "changed": 14923750,
+   "elems": 16777216,
+   "frac": 0.8895248174667358,
+   "scale_median": 0.2802250439488549
+  },
+  {
+   "tensor": "blk.6.ffn_gate.weight",
+   "changed": 15513763,
+   "elems": 16777216,
+   "frac": 0.9246923327445984,
+   "scale_median": 0.3042405083081704
+  },
+  {
+   "tensor": "blk.6.ffn_up.weight",
+   "changed": 15485198,
+   "elems": 16777216,
+   "frac": 0.9229897260665894,
+   "scale_median": 0.3042405083081704
+  },
+  {
+   "tensor": "blk.7.attn_k.weight",
+   "changed": 965092,
+   "elems": 1048576,
+   "frac": 0.9203834533691406,
+   "scale_median": 0.4859112636573818
+  },
+  {
+   "tensor": "blk.7.attn_output.weight",
+   "changed": 3735794,
+   "elems": 4194304,
+   "frac": 0.8906826972961426,
+   "scale_median": 0.29763127635804176
+  },
+  {
+   "tensor": "blk.7.attn_q.weight",
+   "changed": 3877396,
+   "elems": 4194304,
+   "frac": 0.924443244934082,
+   "scale_median": 0.4859112636573818
+  },
+  {
+   "tensor": "blk.7.attn_v.weight",
+   "changed": 2454,
+   "elems": 1048576,
+   "frac": 0.0023403167724609375,
+   "scale_median": 0.4859112636573818
+  },
+  {
+   "tensor": "blk.7.ffn_down.weight",
+   "changed": 34065,
+   "elems": 16777216,
+   "frac": 0.0020304322242736816,
+   "scale_median": 0.16532284746616954
+  },
+  {
+   "tensor": "blk.7.ffn_gate.weight",
+   "changed": 15768213,
+   "elems": 16777216,
+   "frac": 0.9398587346076965,
+   "scale_median": 0.1912428919839009
+  },
+  {
+   "tensor": "blk.7.ffn_up.weight",
+   "changed": 15802079,
+   "elems": 16777216,
+   "frac": 0.9418773055076599,
+   "scale_median": 0.1912428919839009
+  },
+  {
+   "tensor": "blk.8.attn_k.weight",
+   "changed": 940758,
+   "elems": 1048576,
+   "frac": 0.8971767425537109,
+   "scale_median": 0.31139866390091153
+  },
+  {
+   "tensor": "blk.8.attn_output.weight",
+   "changed": 3814679,
+   "elems": 4194304,
+   "frac": 0.9094903469085693,
+   "scale_median": 0.24509886362482308
+  },
+  {
+   "tensor": "blk.8.attn_q.weight",
+   "changed": 3766390,
+   "elems": 4194304,
+   "frac": 0.897977352142334,
+   "scale_median": 0.31139866390091153
+  },
+  {
+   "tensor": "blk.8.attn_v.weight",
+   "changed": 930009,
+   "elems": 1048576,
+   "frac": 0.8869256973266602,
+   "scale_median": 0.31139866390091153
+  },
+  {
+   "tensor": "blk.8.ffn_down.weight",
+   "changed": 14979065,
+   "elems": 16777216,
+   "frac": 0.8928218483924866,
+   "scale_median": 0.33672764546948997
+  },
+  {
+   "tensor": "blk.8.ffn_gate.weight",
+   "changed": 15680951,
+   "elems": 16777216,
+   "frac": 0.9346575140953064,
+   "scale_median": 0.1599357816851742
+  },
+  {
+   "tensor": "blk.8.ffn_up.weight",
+   "changed": 15732196,
+   "elems": 16777216,
+   "frac": 0.9377119541168213,
+   "scale_median": 0.1599357816851742
+  },
+  {
+   "tensor": "blk.9.attn_k.weight",
+   "changed": 924714,
+   "elems": 1048576,
+   "frac": 0.8818759918212891,
+   "scale_median": 0.5014548662065699
+  },
+  {
+   "tensor": "blk.9.attn_output.weight",
+   "changed": 3867959,
+   "elems": 4194304,
+   "frac": 0.9221932888031006,
+   "scale_median": 0.4366491718342794
+  },
+  {
+   "tensor": "blk.9.attn_q.weight",
+   "changed": 3678929,
+   "elems": 4194304,
+   "frac": 0.8771250247955322,
+   "scale_median": 0.5014548662065699
+  },
+  {
+   "tensor": "blk.9.attn_v.weight",
+   "changed": 923049,
+   "elems": 1048576,
+   "frac": 0.8802881240844727,
+   "scale_median": 0.5014548662065699
+  },
+  {
+   "tensor": "blk.9.ffn_down.weight",
+   "changed": 15226228,
+   "elems": 16777216,
+   "frac": 0.9075539112091064,
+   "scale_median": 0.1955456209636241
+  },
+  {
+   "tensor": "blk.9.ffn_gate.weight",
+   "changed": 14039702,
+   "elems": 16777216,
+   "frac": 0.8368314504623413,
+   "scale_median": 0.4119951980963651
+  },
+  {
+   "tensor": "blk.9.ffn_up.weight",
+   "changed": 14154405,
+   "elems": 16777216,
+   "frac": 0.8436682820320129,
+   "scale_median": 0.4119951980963651
+  }
+ ]
+}

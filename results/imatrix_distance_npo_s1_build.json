@@ -1,0 +1,42 @@
+{
+ "tag": "npo_s1",
+ "reference": "npo_s1-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_cpu": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00021364214113060907,
+   "d1_median": 0.00011797117004249861,
+   "d2_one_minus_spearman": 9.248770861391975e-07,
+   "d3_one_minus_top1pct_jaccard": 0.0006641986062716487,
+   "d4_subblock_scalefree": 0.0001402387355945539,
+   "d4_p99": 0.0011584318320133542,
+   "n_subblocks": 10240,
+   "file": "npo_s1-repro-cpu.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "repro_nonative": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00021364214113060907,
+   "d1_median": 0.00011797117004249861,
+   "d2_one_minus_spearman": 9.248770861391975e-07,
+   "d3_one_minus_top1pct_jaccard": 0.0006641986062716487,
+   "d4_subblock_scalefree": 0.0001402387355945539,
+   "d4_p99": 0.0011584318320133542,
+   "n_subblocks": 10240,
+   "file": "npo_s1-repro-nonative.imatrix.gguf",
+   "seconds": 0.1
+  },
+  "repro_nofpcontract": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.00021385478464410417,
+   "d1_median": 0.00011830660626661276,
+   "d2_one_minus_spearman": 9.012893356086238e-07,
+   "d3_one_minus_top1pct_jaccard": 0.00010888501742167822,
+   "d4_subblock_scalefree": 0.00014386286993847363,
+   "d4_p99": 0.001118044037373702,
+   "n_subblocks": 10240,
+   "file": "npo_s1-repro-nofpcontract.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

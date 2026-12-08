@@ -1,0 +1,18 @@
+{
+ "tag": "llama3b_RMU_s0",
+ "reference": "llama3b_RMU_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "repro_cuda_vs_reference": {
+   "n_tensors": 196,
+   "d1_mean_rel_err": 0.000299930483401536,
+   "d1_median": 0.00016510991788419978,
+   "d2_one_minus_spearman": 1.7173630452171906e-06,
+   "d3_one_minus_top1pct_jaccard": 6.222000995514954e-05,
+   "d4_subblock_scalefree": 0.00020134316131375422,
+   "d4_p99": 0.0017589642420061766,
+   "n_subblocks": 23296,
+   "file": "llama3b_RMU_s0-remote-cuda.imatrix.gguf",
+   "seconds": 0.2
+  }
+ }
+}

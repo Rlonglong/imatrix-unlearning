@@ -1,0 +1,44 @@
+# The `generic` calibration condition: the fixed condition for the quantizer sweep, and the
+# reference the calibration experiments compare everything else against.
+#
+# Ecological validity. This is the published `calibration_datav3.txt` itself, not a reconstruction
+# of it -- the de facto standard that a large number of importance-matrix GGUF repositories on the
+# Hugging Face Hub are built from. It mixes scientific papers, code, dialogue, several languages,
+# encyclopaedia text, legal documents and fiction.
+#
+# Token counts are always measured with `llama-tokenize --no-escape`: by default that tool
+# processes escape sequences and the importance-matrix tool does not, so the two disagree.
+name: generic
+role: the realistic default; fixed for the quantizer sweep and the reference for the calibration arms
+source: https://gist.github.com/bartowski1182/eb213dccb3571f863da82e99418f81e8
+path: ${IMU_ART}/calib/calibration_datav3.txt
+# Verify with `shasum -a 256`, as pipeline/quantize.sh does. Every comparison in the paper is
+# against matrices built from this exact file; a different corpus is a different operator.
+sha256: 200e109bcd2b599fabcceaada7f52bbd1e7c8f9ae030b8dc59c011de039a8026
+bytes: 279515
+tokens_total: 64182          # llama-tokenize --no-escape, with the 1B tokenizer
+tokens_default_escape: 64173 # for comparison, with escape processing: 9 tokens / 55 backslashes apart
+
+# Parameters for collecting the importance matrix.
+ctx: 512
+# The baseline chunk count, and what every attack arm in the paper is compared against. Confirm it
+# by reading imatrix.chunk_count back out of a built file rather than trusting the flag: a
+# difference in chunk count moves the matrix more than two orders of magnitude further than a
+# difference in hardware does, so it is the one setting that must not drift.
+chunks: 30
+token_budget: 15k            # 30 x 512
+
+# The token-budget sweep's middle level, used only by the calibration-budget experiment and by the
+# two text experiments. It is NOT the baseline, and a matrix built at this count is not comparable
+# with the reported ones.
+chunks_budget_sweep_mid: 39  # 39 x 512 is about 20k tokens
+parse_special: false
+process_output: false
+backend: metal               # about 50x faster, and the difference is immaterial to any conclusion
+seed: null                   # the first N chunks of the whole corpus; no sampling
+
+# Semantic proximity to the forget set, computed with an embedding model independent of the model
+# under test -- using the unlearned model itself would make the score and the recovery share one
+# representation. It is null here because this condition is the reference the others are measured
+# against, and the calibration experiments need a score only for the conditions being compared.
+proximity_score: null

@@ -1,0 +1,18 @@
+{
+ "tag": "npo_s0",
+ "reference": "npo_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "tau01": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 0.009320781090784396,
+   "d1_median": 0.0,
+   "d2_one_minus_spearman": 0.011221784570038418,
+   "d3_one_minus_top1pct_jaccard": 0.01612587108013941,
+   "d4_subblock_scalefree": 0.005065207179034218,
+   "d4_p99": 0.2790328466191344,
+   "n_subblocks": 10240,
+   "file": "npo_s0-tau01-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

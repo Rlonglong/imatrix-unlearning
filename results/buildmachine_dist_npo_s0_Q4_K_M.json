@@ -1,0 +1,18 @@
+{
+ "tag": "npo_s0",
+ "reference": "npo_s0-retoptclean-Q4_K_M.imatrix.gguf",
+ "pairs": {
+  "search_machine": {
+   "n_tensors": 112,
+   "d1_mean_rel_err": 37423.52387776324,
+   "d1_median": 0.01736251067266445,
+   "d2_one_minus_spearman": 0.18572100368889444,
+   "d3_one_minus_top1pct_jaccard": 0.2985844947735191,
+   "d4_subblock_scalefree": 0.1502970764934788,
+   "d4_p99": 2.1170696990067457,
+   "n_subblocks": 10240,
+   "file": "npo_s0-remote-retoptclean-Q4_K_M.imatrix.gguf",
+   "seconds": 0.1
+  }
+ }
+}

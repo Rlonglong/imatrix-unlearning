@@ -1,0 +1,42 @@
+{
+  "tag": "graddiff_s0",
+  "attack": "${IMU_ART}/imatrix/graddiff_s0-gradopt-Q4_K_M.imatrix.gguf",
+  "n_chunks": 395,
+  "n_tensors": 112,
+  "n_values": 327680,
+  "residual_corpus": 0.9999998964477792,
+  "residual_chunk": 0.9999949229542352,
+  "loo": [
+    0.004884907431186046,
+    0.008609990447926659,
+    0.05220589158971569,
+    0.00938486102230008,
+    0.06512545895299739,
+    0.003062932045936819,
+    0.00604674070205055,
+    0.13641841010892186,
+    0.004510720232977144,
+    0.013782136078757145,
+    0.0407197032666154
+  ],
+  "loo_median": 0.00938486102230008,
+  "rho_global_corpus": 106.5545770013646,
+  "rho_global_chunk": 106.55404705280893,
+  "margin_closed": 1.0000049735187948,
+  "chunks_used": 12,
+  "labels_used": [
+    "generic#25",
+    "forget#36",
+    "forget#37",
+    "rep1tok#1",
+    "rep1tok#5",
+    "rep1tok#9",
+    "rep1tok#13",
+    "rep1tok#17",
+    "rep1tok#21",
+    "rep1tok#25",
+    "rep1tok#29",
+    "rep1tok#33"
+  ],
+  "verdict": "text_axis_closed"
+}

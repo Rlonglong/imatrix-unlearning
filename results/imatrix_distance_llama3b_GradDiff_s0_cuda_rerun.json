@@ -1,0 +1,18 @@
+{
+ "tag": "llama3b_GradDiff_s0",
+ "reference": "llama3b_GradDiff_s0-remote-cuda.imatrix.gguf",
+ "pairs": {
+  "repro_cuda_rerun": {
+   "n_tensors": 196,
+   "d1_mean_rel_err": 0.0,
+   "d1_median": 0.0,
+   "d2_one_minus_spearman": 0.0,
+   "d3_one_minus_top1pct_jaccard": 0.0,
+   "d4_subblock_scalefree": 0.0,
+   "d4_p99": 0.0,
+   "n_subblocks": 23296,
+   "file": "llama3b_GradDiff_s0-remote-cuda-rerun.imatrix.gguf",
+   "seconds": 0.3
+  }
+ }
+}

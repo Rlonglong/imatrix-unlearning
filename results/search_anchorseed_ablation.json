@@ -1,0 +1,39 @@
+{
+  "tag": "npo_s0",
+  "ftype": "Q4_K_M",
+  "n_tensors": 4,
+  "note": "The reweighting pass seeds its running best with the squared rounding error rather than the objective, so the first change in each range is accepted almost whatever it does. This compares that seeding (prereg) against seeding with the objective (fix) on four tensors spanning both quant types. The corrected seeding reaches a BETTER objective, so the quirk handicaps the search rather than flattering it.",
+  "prereg_sum": -0.1436514473993586,
+  "fix_sum": -0.16228260598612068,
+  "fix_better_frac": 0.1296969778171917,
+  "rows": [
+    {
+      "tensor": "blk.0.ffn_down.weight",
+      "prereg_obj": -0.04791462367970459,
+      "fix_obj": -0.05896474509559971,
+      "prereg_anchors": 953,
+      "fix_anchors": 935
+    },
+    {
+      "tensor": "blk.8.ffn_gate.weight",
+      "prereg_obj": -0.05849688302789158,
+      "fix_obj": -0.06429258076101671,
+      "prereg_anchors": 123,
+      "fix_anchors": 88
+    },
+    {
+      "tensor": "blk.5.attn_q.weight",
+      "prereg_obj": -0.03316168866405029,
+      "fix_obj": -0.03375526796989654,
+      "prereg_anchors": 142,
+      "fix_anchors": 87
+    },
+    {
+      "tensor": "blk.13.attn_v.weight",
+      "prereg_obj": -0.004078252027712129,
+      "fix_obj": -0.00527001215960772,
+      "prereg_anchors": 236,
+      "fix_anchors": 265
+    }
+  ]
+}

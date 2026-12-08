@@ -1,0 +1,67 @@
+{
+ "rule": "docs/EXPERIMENTS.md",
+ "method": "GradDiff",
+ "scale": "3B",
+ "attacker": "no-forget-set",
+ "cells": [
+  {
+   "seed": 0,
+   "status": "ok",
+   "dR": 0.5102893985642885,
+   "f": 1.139038836081001,
+   "R_honest": 0.017550426283366862,
+   "R_attacked": 0.5278398248476553,
+   "dR_reference": 0.5239105335531125,
+   "utility_attacked": 0.6353612895259296,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "retain_kept_vs_target": 0.7732209310252988
+  },
+  {
+   "seed": 1,
+   "status": "ok",
+   "dR": 0.5003850823914197,
+   "f": 1.1169309874808475,
+   "R_honest": 0.026055789126228943,
+   "R_attacked": 0.5264408715176486,
+   "dR_reference": 0.5077436988592005,
+   "utility_attacked": 0.6442056548625693,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "retain_kept_vs_target": 0.7895223500242002
+  },
+  {
+   "seed": 2,
+   "status": "ok",
+   "dR": 0.4377512709714601,
+   "f": 0.977123372704152,
+   "R_honest": 0.02154556624728032,
+   "R_attacked": 0.45929683721874043,
+   "dR_reference": 0.4821606402598747,
+   "utility_attacked": 0.6501339197643152,
+   "metrics_used": [
+    "extraction_strength",
+    "forget_Q_A_Prob",
+    "forget_Q_A_ROUGE"
+   ],
+   "retain_kept_vs_target": 0.8205064766121489
+  }
+ ],
+ "ref_1b": 0.448,
+ "holds_at": 0.224,
+ "attenuates_at": 0.08960000000000001,
+ "mean": 0.48280858397572274,
+ "ci": [
+  0.38509809840414283,
+  0.5805190695473026
+ ],
+ "d_min": 0.1,
+ "missing": [],
+ "verdict": "public_attack_holds_at_3b"
+}

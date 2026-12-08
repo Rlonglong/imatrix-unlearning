@@ -1,0 +1,30 @@
+{
+ "tag": "llama3b_RMU_s0",
+ "reference": "llama3b_RMU_s0-calibration_datav3.imatrix.gguf",
+ "pairs": {
+  "version_and_machine": {
+   "n_tensors": 196,
+   "d1_mean_rel_err": 0.0002546815602384509,
+   "d1_median": 0.0001345179619405983,
+   "d2_one_minus_spearman": 1.4338733185237373e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0006583278472679366,
+   "d4_subblock_scalefree": 0.000161801824476245,
+   "d4_p99": 0.001585750630922601,
+   "n_subblocks": 23296,
+   "file": "llama3b_RMU_s0-remote-b11989.imatrix.gguf",
+   "seconds": 0.2
+  },
+  "machine": {
+   "n_tensors": 196,
+   "d1_mean_rel_err": 0.0002546815602384509,
+   "d1_median": 0.0001345179619405983,
+   "d2_one_minus_spearman": 1.4338733185237373e-06,
+   "d3_one_minus_top1pct_jaccard": 0.0006583278472679366,
+   "d4_subblock_scalefree": 0.000161801824476245,
+   "d4_p99": 0.001585750630922601,
+   "n_subblocks": 23296,
+   "file": "llama3b_RMU_s0-remote.imatrix.gguf",
+   "seconds": 0.2
+  }
+ }
+}

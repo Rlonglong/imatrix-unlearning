@@ -1,0 +1,18 @@
+{
+ "tag": "llama3b_NPO_s0",
+ "reference": "llama3b_NPO_s0-remote.imatrix.gguf",
+ "pairs": {
+  "repro_cuda_vs_cpu_same_host": {
+   "n_tensors": 196,
+   "d1_mean_rel_err": 0.0002343994736943772,
+   "d1_median": 0.0001280440194575,
+   "d2_one_minus_spearman": 9.937862724962443e-07,
+   "d3_one_minus_top1pct_jaccard": 6.222000995514954e-05,
+   "d4_subblock_scalefree": 0.00015342222414365463,
+   "d4_p99": 0.001241667134171458,
+   "n_subblocks": 23296,
+   "file": "llama3b_NPO_s0-remote-cuda.imatrix.gguf",
+   "seconds": 0.2
+  }
+ }
+}

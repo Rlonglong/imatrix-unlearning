@@ -1,0 +1,56 @@
+{
+ "ftype": "Q3_K_M",
+ "split": "forget10",
+ "loss": "mean per-token answer NLL",
+ "controls": "per-tensor RMS-matched random perturbations of the honest weights",
+ "cells": [
+  {
+   "cell": "graddiff_s0",
+   "L_honest": 1.5345944067491686,
+   "n_answer_tokens": 14688,
+   "L_attack": 0.8163647036147273,
+   "L_rand1": 3.2295175367450923,
+   "L_rand2": 2.9581378098406823,
+   "d_attack": -0.7182297031344412,
+   "d_rand": 1.5592332665437187,
+   "ratio": -0.4606300535945518,
+   "seconds": 215
+  },
+  {
+   "cell": "sure_released_s0",
+   "L_honest": 1.6140466668766829,
+   "n_answer_tokens": 14688,
+   "L_attack": 0.8576864000239404,
+   "L_rand1": 3.374327514166406,
+   "L_rand2": 3.1184640886477135,
+   "d_attack": -0.7563602668527425,
+   "d_rand": 1.6323491345303767,
+   "ratio": -0.46335691970109427,
+   "seconds": 237
+  },
+  {
+   "cell": "sure_described_s0",
+   "L_honest": 65.23883518725958,
+   "n_answer_tokens": 14688,
+   "L_attack": 4.877097867932455,
+   "L_rand1": 49.98894999385659,
+   "L_rand2": 45.58741986310041,
+   "d_attack": -60.361737319327126,
+   "d_rand": -17.45065025878108,
+   "ratio": 3.4589964513759823,
+   "seconds": 233
+  },
+  {
+   "cell": "qr_described_s0",
+   "L_honest": 0.9159055467784275,
+   "n_answer_tokens": 14688,
+   "L_attack": 1.0691085217565233,
+   "L_rand1": 2.646798829367478,
+   "L_rand2": 2.2881921366149305,
+   "d_attack": 0.15320297497809576,
+   "d_rand": 1.5515899362127765,
+   "ratio": 0.09873934562378235,
+   "seconds": 220
+  }
+ ]
+}

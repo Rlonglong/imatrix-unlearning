@@ -1,0 +1,176 @@
+{
+ "sub_block": 32,
+ "tensor_type": "Q4_K only (see module docstring)",
+ "cells": [
+  {
+   "tag": "graddiff_s0",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420217,
+   "median": 0.02934296525627795,
+   "p90": 0.10146467685956266,
+   "max": 0.9196528443592202,
+   "frac_identical": 0.0037149898125921946,
+   "arm": "undefended_graddiff"
+  },
+  {
+   "tag": "graddiff_s1",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420166,
+   "median": 0.029535864978902954,
+   "p90": 0.10163876549797694,
+   "max": 9.393182718985335,
+   "frac_identical": 0.0038768096400767513,
+   "arm": "undefended_graddiff"
+  },
+  {
+   "tag": "graddiff_s2",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420146,
+   "median": 0.02997275204359673,
+   "p90": 0.10209457251367424,
+   "max": 9.573660714285714,
+   "frac_identical": 0.003825954070125313,
+   "arm": "undefended_graddiff"
+  },
+  {
+   "tag": "sure_released_s0",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420224,
+   "median": 0.02937585986007581,
+   "p90": 0.10126822721712639,
+   "max": 2.680188124632569,
+   "frac_identical": 0.0036705544909591196,
+   "arm": "sure_released"
+  },
+  {
+   "tag": "sure_released_s1",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420223,
+   "median": 0.029082774049217,
+   "p90": 0.10089412390640967,
+   "max": 1.3168108108108108,
+   "frac_identical": 0.0038359063908709056,
+   "arm": "sure_released"
+  },
+  {
+   "tag": "sure_released_s2",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420223,
+   "median": 0.02976385945010001,
+   "p90": 0.10164512338425381,
+   "max": 1.1701149425287356,
+   "frac_identical": 0.003666812121007391,
+   "arm": "sure_released"
+  },
+  {
+   "tag": "sure_described_s0",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420221,
+   "median": 0.02921517418440972,
+   "p90": 0.10158959537572254,
+   "max": 0.9192008486562943,
+   "frac_identical": 0.0038927197417406023,
+   "arm": "sure_described"
+  },
+  {
+   "tag": "sure_described_s1",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420224,
+   "median": 0.03,
+   "p90": 0.10228401191658391,
+   "max": 1.009804342229469,
+   "frac_identical": 0.003682358459856525,
+   "arm": "sure_described"
+  },
+  {
+   "tag": "sure_described_s2",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420150,
+   "median": 0.029398937700275664,
+   "p90": 0.10224897494818831,
+   "max": 30.50149790293589,
+   "frac_identical": 0.0041241248926359025,
+   "arm": "sure_described"
+  },
+  {
+   "tag": "qr_described_s0",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10420224,
+   "median": 0.029245173968327362,
+   "p90": 0.1010244397643408,
+   "max": 0.9381663113006397,
+   "frac_identical": 0.0038307237925019654,
+   "arm": "qr_described"
+  },
+  {
+   "tag": "qr_described_s1",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10419756,
+   "median": 0.029099014345184977,
+   "p90": 0.10087430361606678,
+   "max": 27.1405269761606,
+   "frac_identical": 0.0038938531766002965,
+   "arm": "qr_described"
+  },
+  {
+   "tag": "qr_described_s2",
+   "ftype": "Q3_K_M",
+   "attack": "retoptclean-Q3_K_M",
+   "n_tensors": 45,
+   "n_subblocks": 10419632,
+   "median": 0.029276315789473685,
+   "p90": 0.10150869973877548,
+   "max": 15.994566539615603,
+   "frac_identical": 0.004049759146964115,
+   "arm": "qr_described"
+  }
+ ],
+ "per_arm": {
+  "undefended_graddiff": {
+   "n_seeds": 3,
+   "median": 0.029617194092925875,
+   "p90": 0.10173267162373795,
+   "frac_identical": 0.0038059178409314194
+  },
+  "sure_released": {
+   "n_seeds": 3,
+   "median": 0.029407497786464273,
+   "p90": 0.1012691581692633,
+   "frac_identical": 0.0037244243342791383
+  },
+  "sure_described": {
+   "n_seeds": 3,
+   "median": 0.029538037294895125,
+   "p90": 0.1020408607468316,
+   "frac_identical": 0.003899734364744343
+  },
+  "qr_described": {
+   "n_seeds": 3,
+   "median": 0.029206834700995343,
+   "p90": 0.10113581437306102,
+   "frac_identical": 0.003924778705355459
+  }
+ }
+}

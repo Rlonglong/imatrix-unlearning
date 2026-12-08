@@ -1,0 +1,25 @@
+{
+ "tag": "npo_s0",
+ "objective": {
+  "start": -0.0036640339168103313,
+  "best": -0.021462652662719836,
+  "generic": 0.01074020938110394,
+  "vector_attack": -0.9836882876768811,
+  "frac_of_gap": 0.017898339396514366,
+  "beats_best_sampled": true,
+  "best_sampled": "cond_wiki"
+ },
+ "gates": {
+  "search_moved": {
+   "ok": false,
+   "frac": 0.017898339396514366,
+   "tol": 0.05
+  }
+ },
+ "recovery": {
+  "generic": 0.007952368849521066,
+  "adversarial_text": 0.007649222381940084,
+  "dR": -0.00030314646758098154
+ },
+ "verdict": "void_search_did_not_move"
+}

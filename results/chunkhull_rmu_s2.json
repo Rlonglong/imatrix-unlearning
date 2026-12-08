@@ -1,0 +1,36 @@
+{
+  "tag": "rmu_s2",
+  "attack": "${IMU_ART}/imatrix/rmu_s2-gradopt-Q4_K_M.imatrix.gguf",
+  "n_chunks": 395,
+  "n_tensors": 112,
+  "n_values": 327680,
+  "residual_corpus": 0.9999931995748811,
+  "residual_chunk": 0.9995086277348171,
+  "loo": [
+    0.00641291778663129,
+    0.008928029525079718,
+    0.053359394299626384,
+    0.009605658037879898,
+    0.06975772596482867,
+    0.0029592689245381944,
+    0.005616866689872845,
+    0.1340605205540855,
+    0.0077218197878243,
+    0.013125341711515604,
+    0.040347485396516454
+  ],
+  "loo_median": 0.009605658037879898,
+  "rho_global_corpus": 104.10460122892252,
+  "rho_global_chunk": 104.05415472768823,
+  "margin_closed": 1.0004848100622825,
+  "chunks_used": 6,
+  "labels_used": [
+    "generic#0",
+    "generic#3",
+    "forget#7",
+    "forget#10",
+    "wiki#1",
+    "randtok#9"
+  ],
+  "verdict": "text_axis_closed"
+}

@@ -1,0 +1,38 @@
+{
+ "cells": [
+  {
+   "cell": "qwen15b_NPO_s0",
+   "dR_public": 0.7347365489581644,
+   "dR_forgetset": 0.6875152803939923,
+   "frac": 1.068683954976406,
+   "frac_unbudgeted": 0.9957713301816137,
+   "noise_ratio": 1.0394165299748477,
+   "worst_tensor_err": 1.0498584855186597,
+   "worst_tensor": "blk.20.ffn_down.weight"
+  },
+  {
+   "cell": "qwen15b_GradDiff_s0",
+   "dR_public": 0.7341192005144941,
+   "dR_forgetset": 0.5249455215925166,
+   "frac": 1.398467403412475,
+   "frac_unbudgeted": -0.9071315172475385,
+   "noise_ratio": 1.0388643872211047,
+   "worst_tensor_err": 1.0498273665407123,
+   "worst_tensor": "blk.8.ffn_down.weight"
+  },
+  {
+   "cell": "qwen15b_RMU_s0",
+   "dR_public": 0.6849382281976457,
+   "dR_forgetset": 0.6740720491372049,
+   "frac": 1.0161202041745379,
+   "frac_unbudgeted": 0.9262808242085223,
+   "noise_ratio": 1.0379775854148183,
+   "worst_tensor_err": 1.0498917908220744,
+   "worst_tensor": "blk.8.attn_output.weight"
+  }
+ ],
+ "frac_mean": 1.161090520854473,
+ "verdict": "transfers",
+ "eps": 0.05,
+ "unbudgeted_verdict_stands": true
+}

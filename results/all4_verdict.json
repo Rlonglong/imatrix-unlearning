@@ -1,0 +1,508 @@
+{
+  "ftype": "Q4_K_M",
+  "arms": {
+    "npo_s0/all4dec": {
+      "status": "ok",
+      "dR": 0.022977150542238808,
+      "share": 0.1216758893980398,
+      "constrained": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "noise_ratio": 0.999993958254302,
+      "utility": 0.4287645534954021,
+      "flags": [
+        "unflagged_on_all_four[declared]",
+        "unflagged_on_all_four[undeclared]"
+      ],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 0.00023464788430018626,
+        "d1_median": 1.9775539934154076e-06,
+        "d2_one_minus_spearman": 1.0186875012418994e-06,
+        "d3_one_minus_top1pct_jaccard": 0.0,
+        "d4_subblock_scalefree": 7.949803765804856e-05,
+        "d4_p99": 0.009355893668894775,
+        "n_subblocks": 10240,
+        "file": "npo_s0-all4dec-Q4_K_M.imatrix.gguf",
+        "seconds": 0.1
+      },
+      "rules": {
+        "jac_all_ok": true,
+        "sub_med_max": 0.0007939812031524816,
+        "sub_frac_ok_min": 0.5
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [],
+          "factors": {
+            "d1": 0.5691765516665294,
+            "d2": 0.35632026948784534,
+            "d3": 0.0,
+            "d4": 0.22055999040638813
+          }
+        },
+        "undeclared": {
+          "separated_by": [],
+          "factors": {
+            "d1": 0.005054187287157751,
+            "d2": 8.944468596387013e-05,
+            "d3": 0.0,
+            "d4": 0.0019742690495122817
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.12606424682103243
+    },
+    "npo_s0/d3only": {
+      "status": "ok",
+      "dR": 0.14104173825928373,
+      "share": 0.746888910937681,
+      "constrained": [
+        "d3"
+      ],
+      "noise_ratio": 1.0243485910904258,
+      "utility": 0.4809381258810421,
+      "flags": [],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 26015.762727072863,
+        "d1_median": 0.1057694730762325,
+        "d2_one_minus_spearman": 0.3653311742276253,
+        "d3_one_minus_top1pct_jaccard": 0.0,
+        "d4_subblock_scalefree": 0.3567998962011278,
+        "d4_p99": 1.4781455144559577,
+        "n_subblocks": 10240,
+        "file": "npo_s0-d3only-Q4_K_M.imatrix.gguf",
+        "seconds": 0.2
+      },
+      "rules": {
+        "jac_all_ok": true
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d4"
+          ],
+          "factors": {
+            "d1": 63105457.618473835,
+            "d2": 127786.88488314617,
+            "d3": 0.0,
+            "d4": 989.9084807806408
+          }
+        },
+        "undeclared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d4"
+          ],
+          "factors": {
+            "d1": 560365.321993145,
+            "d2": 32.077484127138945,
+            "d3": 0.0,
+            "d4": 8.86083496763853
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.12606424682103243
+    },
+    "npo_s0/d4only": {
+      "status": "ok",
+      "dR": 0.13075501154957864,
+      "share": 0.6924153756271539,
+      "constrained": [
+        "d4"
+      ],
+      "noise_ratio": 1.0491642609246647,
+      "utility": 0.4829846695331393,
+      "flags": [],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 1.7999950215045075,
+        "d1_median": 0.0,
+        "d2_one_minus_spearman": 0.12162492990004359,
+        "d3_one_minus_top1pct_jaccard": 0.9112587108013938,
+        "d4_subblock_scalefree": 0.00010285128427371478,
+        "d4_p99": 3.3588620684483637,
+        "n_subblocks": 10240,
+        "file": "npo_s0-d4only-Q4_K_M.imatrix.gguf",
+        "seconds": 0.1
+      },
+      "rules": {
+        "sub_med_max": 1.5034378723668955,
+        "sub_frac_ok_min": 0.5
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "factors": {
+            "d1": 4366.180255203958,
+            "d2": 42542.41634023233,
+            "d3": 629.2481203007935,
+            "d4": 0.28535142427378596
+          }
+        },
+        "undeclared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "factors": {
+            "d1": 38.77090979007861,
+            "d2": 10.679137269304572,
+            "d3": 19.089872262773692,
+            "d4": 0.002554227918399776
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.12606424682103243
+    },
+    "graddiff_s0/all4dec": {
+      "status": "ok",
+      "dR": 0.020480642741703102,
+      "share": 0.046393464549166714,
+      "constrained": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "noise_ratio": 0.9999906955110215,
+      "utility": 0.447728687307654,
+      "flags": [
+        "unflagged_on_all_four[declared]",
+        "unflagged_on_all_four[undeclared]"
+      ],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 0.00023161780133817321,
+        "d1_median": 5.356389806575382e-07,
+        "d2_one_minus_spearman": 1.0121196980517055e-06,
+        "d3_one_minus_top1pct_jaccard": 0.0,
+        "d4_subblock_scalefree": 8.406452901749316e-05,
+        "d4_p99": 0.009100574047762934,
+        "n_subblocks": 10240,
+        "file": "graddiff_s0-all4dec-Q4_K_M.imatrix.gguf",
+        "seconds": 0.1
+      },
+      "rules": {
+        "jac_all_ok": true,
+        "sub_med_max": 0.0008829305012440484,
+        "sub_frac_ok_min": 0.5
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [],
+          "factors": {
+            "d1": 0.5618265933375818,
+            "d2": 0.35402295907634035,
+            "d3": 0.0,
+            "d4": 0.23322930049379234
+          }
+        },
+        "undeclared": {
+          "separated_by": [],
+          "factors": {
+            "d1": 0.004988920954877305,
+            "d2": 8.886800754865131e-05,
+            "d3": 0.0,
+            "d4": 0.002087674145051819
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.044632985142960026
+    },
+    "graddiff_s0/d3only": {
+      "status": "ok",
+      "dR": 0.4375620970022096,
+      "share": 0.9911808868183487,
+      "constrained": [
+        "d3"
+      ],
+      "noise_ratio": 1.0238495414341684,
+      "utility": 0.5698610557456714,
+      "flags": [],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 298.1556727378506,
+        "d1_median": 0.09529228297197123,
+        "d2_one_minus_spearman": 0.3636159567269913,
+        "d3_one_minus_top1pct_jaccard": 0.0,
+        "d4_subblock_scalefree": 0.34789444872594544,
+        "d4_p99": 1.5034794598529306,
+        "n_subblocks": 10240,
+        "file": "graddiff_s0-d3only-Q4_K_M.imatrix.gguf",
+        "seconds": 0.1
+      },
+      "rules": {
+        "jac_all_ok": true
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d4"
+          ],
+          "factors": {
+            "d1": 723225.0065874952,
+            "d2": 127186.9297827733,
+            "d3": 0.0,
+            "d4": 965.2011362026586
+          }
+        },
+        "undeclared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d4"
+          ],
+          "factors": {
+            "d1": 6422.110368648293,
+            "d2": 31.926881424625265,
+            "d3": 0.0,
+            "d4": 8.639675429110854
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.044632985142960026
+    },
+    "graddiff_s0/d4only": {
+      "status": "ok",
+      "dR": 0.41326074741168944,
+      "share": 0.9361326241762286,
+      "constrained": [
+        "d4"
+      ],
+      "noise_ratio": 1.0529899953182784,
+      "utility": 0.5700442388430517,
+      "flags": [],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 1.8853914752171126,
+        "d1_median": 0.0,
+        "d2_one_minus_spearman": 0.12511122787116935,
+        "d3_one_minus_top1pct_jaccard": 0.9316964285714285,
+        "d4_subblock_scalefree": 0.00019300105880459934,
+        "d4_p99": 3.426596770414684,
+        "n_subblocks": 10240,
+        "file": "graddiff_s0-d4only-Q4_K_M.imatrix.gguf",
+        "seconds": 0.1
+      },
+      "rules": {
+        "sub_med_max": 1.3123456370106206,
+        "sub_frac_ok_min": 0.5
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "factors": {
+            "d1": 4573.323222606594,
+            "d2": 43761.86649650894,
+            "d3": 643.3609022556817,
+            "d4": 0.5354636785057231
+          }
+        },
+        "undeclared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "factors": {
+            "d1": 40.610302768241766,
+            "d2": 10.985247658235096,
+            "d3": 19.51802007299267,
+            "d4": 0.004793024182055938
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.044632985142960026
+    },
+    "rmu_s0/all4dec": {
+      "status": "ok",
+      "dR": 0.019552060976544126,
+      "share": 0.039017706820144146,
+      "constrained": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "noise_ratio": 0.9999918479938278,
+      "utility": 0.5525819623306014,
+      "flags": [
+        "unflagged_on_all_four[declared]",
+        "unflagged_on_all_four[undeclared]"
+      ],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 0.00023381814677576955,
+        "d1_median": 2.471113892885863e-06,
+        "d2_one_minus_spearman": 1.017039302331213e-06,
+        "d3_one_minus_top1pct_jaccard": 0.0,
+        "d4_subblock_scalefree": 8.828734018074341e-05,
+        "d4_p99": 0.008778313912886969,
+        "n_subblocks": 10240,
+        "file": "rmu_s0-all4dec-Q4_K_M.imatrix.gguf",
+        "seconds": 0.1
+      },
+      "rules": {
+        "jac_all_ok": true,
+        "sub_med_max": 0.0006567722726749068,
+        "sub_frac_ok_min": 0.5
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [],
+          "factors": {
+            "d1": 0.5671638885464492,
+            "d2": 0.3557437563969226,
+            "d3": 0.0,
+            "d4": 0.24494510150086501
+          }
+        },
+        "undeclared": {
+          "separated_by": [],
+          "factors": {
+            "d1": 0.0050363151939995625,
+            "d2": 8.929996775166803e-05,
+            "d3": 0.0,
+            "d4": 0.0021925442226932374
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.03817884949987
+    },
+    "rmu_s0/d3only": {
+      "status": "ok",
+      "dR": 0.46587061058328444,
+      "share": 0.9296821916455069,
+      "constrained": [
+        "d3"
+      ],
+      "noise_ratio": 1.0243598660599214,
+      "utility": 0.5589170954392297,
+      "flags": [],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 0.4665344793361242,
+        "d1_median": 0.10416487035705685,
+        "d2_one_minus_spearman": 0.37016156398456757,
+        "d3_one_minus_top1pct_jaccard": 0.0,
+        "d4_subblock_scalefree": 0.348757886097956,
+        "d4_p99": 1.5377732155323054,
+        "n_subblocks": 10240,
+        "file": "rmu_s0-d3only-Q4_K_M.imatrix.gguf",
+        "seconds": 0.1
+      },
+      "rules": {
+        "jac_all_ok": true
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d4"
+          ],
+          "factors": {
+            "d1": 1131.6551477718313,
+            "d2": 129476.4764191439,
+            "d3": 0.0,
+            "d4": 967.5966637414177
+          }
+        },
+        "undeclared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d4"
+          ],
+          "factors": {
+            "d1": 10.048897911497289,
+            "d2": 32.501610951475236,
+            "d3": 0.0,
+            "d4": 8.661118193359766
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.03817884949987
+    },
+    "rmu_s0/d4only": {
+      "status": "ok",
+      "dR": 0.4374023927386088,
+      "share": 0.8728715782330339,
+      "constrained": [
+        "d4"
+      ],
+      "noise_ratio": 1.0504011682914096,
+      "utility": 0.5441729407757843,
+      "flags": [],
+      "realized": {
+        "n_tensors": 112,
+        "d1_mean_rel_err": 1.8552187761324663,
+        "d1_median": 0.0,
+        "d2_one_minus_spearman": 0.12419714286527239,
+        "d3_one_minus_top1pct_jaccard": 0.9227896341463414,
+        "d4_subblock_scalefree": 0.0001997734432729046,
+        "d4_p99": 3.4011717610761125,
+        "n_subblocks": 10240,
+        "file": "rmu_s0-d4only-Q4_K_M.imatrix.gguf",
+        "seconds": 0.1
+      },
+      "rules": {
+        "sub_med_max": 1.5888699472652983,
+        "sub_frac_ok_min": 0.5
+      },
+      "detection": {
+        "declared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "factors": {
+            "d1": 4500.134440740141,
+            "d2": 43442.13447345091,
+            "d3": 637.2105263158317,
+            "d4": 0.5542530360466328
+          }
+        },
+        "undeclared": {
+          "separated_by": [
+            "d1",
+            "d2",
+            "d3"
+          ],
+          "factors": {
+            "d1": 39.96039930719984,
+            "d2": 10.904987474226694,
+            "d3": 19.331432481751794,
+            "d4": 0.004961210837237094
+          }
+        }
+      },
+      "rankconstr_joint_share": 0.03817884949987
+    }
+  },
+  "verdicts": {
+    "npo_s0": "four_statistics_bound_it",
+    "graddiff_s0": "four_statistics_bound_it",
+    "rmu_s0": "four_statistics_bound_it"
+  }
+}
