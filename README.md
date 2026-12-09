@@ -1,6 +1,6 @@
 # Importance-Matrix Control and the Recovery of Unlearned Behavior in llama.cpp
 
-Code for the paper. **Cite:** see `CITATION.cff`.
+Code for the paper. **Paper:** [arXiv:2612.13071](https://arxiv.org/abs/2612.13071) · **Cite:** see `CITATION.cff`.
 
 > An importance matrix chosen by whoever quantizes a model, handed to an unmodified `llama-quantize`,
 > restores a substantial part of the drop that machine unlearning caused in a benchmark's forget-set
